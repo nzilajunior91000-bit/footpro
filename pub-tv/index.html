@@ -2,145 +2,142 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>FootPro — Pub TV</title>
+<title>FOOTPRO — Pub TV</title>
 <style>
-  :root { --g:#19e06a; --g2:#0a8f43; --ink:#0b0f0d; }
+  @font-face { font-family:'Barlow'; font-weight:800; font-style:italic; src:url('assets/barlow-800i.woff2') format('woff2'); }
+  /* Identité du site footpro.site : bleu nuit, bleu électrique */
+  :root { --nuit:#050d22; --nuit2:#081530; --bleu:#1ea7ff; --bleu2:#0b6cff; --encre:#eaf1ff; --clair:#e4e8f1; --marine:#0b1630; --ambre:#ffb020; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html,body { background:#000; overflow:hidden; }
-  body { font-family:'Inter Display','Inter',system-ui,sans-serif; font-weight:900; }
+  body { font-family:'Inter Display','Inter',system-ui,sans-serif; font-weight:800; }
   #stage { position:relative; width:1920px; height:1080px; overflow:hidden; background:#000; transform-origin:0 0; }
   .scene { position:absolute; inset:0; overflow:hidden; opacity:0; }
   .abs { position:absolute; left:50%; top:50%; will-change:transform,opacity,filter; }
+  .w { white-space:nowrap; line-height:.98; letter-spacing:-.04em; }
 
-  /* ---------- A : téléphone ---------- */
-  #sA { background:radial-gradient(ellipse at 50% 45%, #0fae55 0%, #06602f 32%, #02200f 68%, #000 100%); perspective:1800px; }
-  #phone { width:400px; height:820px; margin:-410px 0 0 -200px; transform-style:preserve-3d; }
-  #phoneBody { position:absolute; inset:0; border-radius:58px; background:#0a0d0b; border:5px solid #2b302d;
-    box-shadow:0 0 0 2px #000, 0 60px 140px rgba(0,0,0,.75), 0 0 120px rgba(25,224,106,.35); overflow:hidden; padding:26px 20px; color:#fff; }
-  .notch { width:120px; height:30px; border-radius:20px; background:#000; margin:0 auto 18px; }
-  .bar { display:flex; align-items:center; justify-content:space-between; font-size:21px; letter-spacing:-.5px; }
-  .bar b { color:var(--g); }
-  .pill { font:700 11px 'Inter'; background:#17201b; padding:6px 11px; border-radius:20px; color:#9fb3a7; }
-  .hero { margin-top:20px; display:flex; gap:15px; align-items:center; }
-  .ava { width:92px; height:92px; border-radius:50%; background:linear-gradient(135deg,var(--g),#067a37); display:grid; place-items:center;
-    font-size:34px; color:#03150a; box-shadow:0 0 0 4px #0a0d0b, 0 0 0 6px var(--g); }
-  .hero h3 { font-size:25px; letter-spacing:-.6px; }
-  .hero p { font:600 13px 'Inter'; color:#9fb3a7; margin-top:4px; }
-  .tags { display:flex; gap:7px; margin-top:8px; }
-  .tags span { font:700 10px 'Inter'; padding:4px 9px; border-radius:20px; background:rgba(25,224,106,.16); color:var(--g); }
-  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:20px; }
-  .stats div { background:#141a16; border-radius:16px; padding:13px 6px; text-align:center; }
-  .stats b { display:block; font-size:28px; }
-  .stats i { font:600 10px 'Inter'; color:#8a9c91; font-style:normal; text-transform:uppercase; letter-spacing:.8px; }
-  .lbl { font:700 12px 'Inter'; color:#8a9c91; text-transform:uppercase; letter-spacing:1.2px; margin:20px 0 9px; }
-  .vids { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; }
-  .vid { height:104px; border-radius:12px; position:relative; overflow:hidden; }
-  .vid::after { content:''; position:absolute; left:50%; top:50%; margin:-9px 0 0 -6px; border-left:16px solid rgba(255,255,255,.92);
-    border-top:10px solid transparent; border-bottom:10px solid transparent; }
-  .v1{background:linear-gradient(160deg,#1f7a45,#0b2f1a)} .v2{background:linear-gradient(160deg,#274a8a,#0d1a33)}
-  .v3{background:linear-gradient(160deg,#8a3f27,#2d130b)} .v4{background:linear-gradient(160deg,#6b2a86,#200d2b)}
-  .v5{background:linear-gradient(160deg,#1c7f86,#092a2d)} .v6{background:linear-gradient(160deg,#8a7a22,#2d280b)}
-  .seen { margin-top:16px; background:var(--g); color:#03150a; border-radius:16px; padding:13px; font-size:15px; text-align:center; }
-  .card { width:300px; padding:16px 18px; border-radius:20px; background:rgba(12,18,14,.92); border:1px solid rgba(25,224,106,.45);
-    color:#fff; box-shadow:0 30px 70px rgba(0,0,0,.6), 0 0 40px rgba(25,224,106,.25); }
-  .card small { display:block; font:700 11px 'Inter'; color:var(--g); text-transform:uppercase; letter-spacing:1.2px; margin-bottom:5px; }
-  .card span { font-size:20px; letter-spacing:-.4px; line-height:1.15; display:block; }
+  /* ---------- A : téléphone avec le vrai site ---------- */
+  #sA { background:radial-gradient(1300px 800px at 50% 45%, #12439f 0%, #0a245c 35%, var(--nuit) 72%, #02050f 100%); perspective:1900px; }
+  #phone { width:392px; height:812px; margin:-406px 0 0 -196px; transform-style:preserve-3d; }
+  #phoneBody { position:absolute; inset:0; border-radius:56px; background:#000; border:6px solid #1c2233; padding:10px;
+    box-shadow:0 0 0 2px #000, 0 0 0 3px #3a4563, 0 70px 150px rgba(0,0,0,.8), 0 0 140px rgba(30,167,255,.45); }
+  #screen { position:relative; width:100%; height:100%; border-radius:42px; overflow:hidden; background:var(--nuit); }
+  #screen img { position:absolute; left:0; top:0; width:100%; display:block; will-change:transform; }
+  #island { position:absolute; left:50%; top:12px; width:104px; height:28px; margin-left:-52px; border-radius:20px; background:#000; z-index:3; }
+  #glare { position:absolute; inset:0; z-index:2; background:linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%); }
+  .fly { border-radius:18px; overflow:hidden; box-shadow:0 40px 90px rgba(0,0,0,.65), 0 0 0 1px rgba(74,150,255,.5), 0 0 50px rgba(30,167,255,.35); background:#fff; }
+  .fly img { display:block; width:100%; }
 
-  /* ---------- B : pastille logo ---------- */
-  #sB { background:radial-gradient(ellipse at 50% 50%, #0b8f45 0%, #04431f 38%, #010d06 78%, #000 100%); perspective:1400px; }
-  #chip { width:300px; height:300px; margin:-150px 0 0 -150px; border-radius:72px; background:linear-gradient(145deg,#3bff8f,#0fbf58 55%,#078a3c);
-    display:grid; place-items:center; box-shadow:0 0 90px rgba(25,224,106,.95), 0 0 260px rgba(25,224,106,.6), inset 0 3px 0 rgba(255,255,255,.5); }
-  .ring { width:560px; height:560px; margin:-280px 0 0 -280px; border-radius:50%; border:5px solid rgba(60,255,150,.8);
-    box-shadow:0 0 50px rgba(25,224,106,.9), inset 0 0 50px rgba(25,224,106,.6); }
+  /* ---------- B : logo ---------- */
+  #sB { background:radial-gradient(1100px 700px at 50% 50%, #0f3a94 0%, #071a47 40%, var(--nuit) 78%, #02050f 100%); perspective:1400px; }
+  .ring { width:600px; height:600px; margin:-300px 0 0 -300px; border-radius:50%; border:5px solid rgba(80,180,255,.85);
+    box-shadow:0 0 50px rgba(30,167,255,.9), inset 0 0 50px rgba(30,167,255,.6); }
+  #ball svg { display:block; filter:drop-shadow(0 0 60px rgba(30,167,255,.95)) drop-shadow(0 0 160px rgba(11,108,255,.8)); }
+  .logotxt { font-family:'Barlow'; font-style:italic; font-weight:800; letter-spacing:.01em; color:var(--encre); line-height:1; white-space:nowrap; }
+  .logotxt b { color:var(--bleu); font-weight:800; }
 
-  /* ---------- C : typo claire ---------- */
-  #sC { background:radial-gradient(ellipse at 50% 50%, #ffffff 0%, #e9ecea 45%, #aeb5b1 100%); color:var(--ink); }
+  /* ---------- C : typo claire + vraies cartes du site ---------- */
+  #sC { background:radial-gradient(ellipse at 50% 50%, #ffffff 0%, var(--clair) 50%, #b3bdd1 100%); color:var(--marine); perspective:1700px; }
   #camC, #camD { position:absolute; inset:0; will-change:transform; }
-  .w { white-space:nowrap; line-height:.95; letter-spacing:-.045em; transform-origin:50% 50%; }
-  .box { display:inline-block; background:var(--ink); color:#fff; padding:.02em .16em .08em; margin-left:.08em; }
-  .gbox { display:inline-block; background:var(--g); color:#03150a; padding:.02em .16em .08em; margin-left:.08em; }
+  .box { display:inline-block; background:var(--bleu2); color:#fff; padding:.02em .16em .09em; margin-top:.08em; }
+  .box.n { background:var(--marine); }
+  .shot { border-radius:26px; overflow:hidden; background:#fff; box-shadow:0 50px 110px rgba(11,22,48,.38), 0 0 0 1px rgba(11,108,255,.18); }
+  .shot img { display:block; width:100%; }
 
   /* ---------- D : néon ---------- */
-  #sD { background:radial-gradient(ellipse at 50% 55%, #0c120e 0%, #000 70%); }
-  .n1 { color:#ffe14a; text-shadow:0 0 18px #ffd500, 0 0 60px rgba(255,200,0,.75), 0 0 140px rgba(255,180,0,.5); }
-  .n2 { color:#3fa8ff; text-shadow:0 0 18px #1e90ff, 0 0 60px rgba(30,144,255,.8), 0 0 140px rgba(30,144,255,.5); }
-  .n3 { color:#3bff8f; text-shadow:0 0 22px #19e06a, 0 0 80px rgba(25,224,106,.85), 0 0 180px rgba(25,224,106,.55); }
+  #sD { background:radial-gradient(ellipse at 50% 55%, #0a1838 0%, var(--nuit) 45%, #000 85%); }
+  .n1 { color:#fff; text-shadow:0 0 16px #cfe6ff, 0 0 60px rgba(150,200,255,.8), 0 0 140px rgba(120,180,255,.5); }
+  .n2 { color:#59bfff; text-shadow:0 0 18px #1ea7ff, 0 0 60px rgba(30,167,255,.85), 0 0 150px rgba(11,108,255,.6); }
+  .n3 { color:#ffc34d; text-shadow:0 0 18px #ffb020, 0 0 60px rgba(255,176,32,.8), 0 0 140px rgba(255,150,0,.5); }
+  .n4 { color:#eaf4ff; text-shadow:0 0 22px #1ea7ff, 0 0 80px rgba(30,167,255,.9), 0 0 200px rgba(11,108,255,.7); }
+  #bar { width:1500px; height:6px; margin:-3px 0 0 -750px; background:linear-gradient(90deg, transparent, var(--bleu), transparent); box-shadow:0 0 30px var(--bleu); transform-origin:50% 50%; }
 
-  /* ---------- E : logo final ---------- */
-  #sE { background:#000; }
-  #glowE { width:1500px; height:700px; margin:-350px 0 0 -750px; background:radial-gradient(ellipse, rgba(25,224,106,.34) 0%, rgba(25,224,106,.08) 40%, transparent 68%); }
-  #logo { display:flex; align-items:center; gap:34px; color:#fff; font-size:230px; letter-spacing:-.05em; line-height:1;
-    text-shadow:0 0 30px rgba(255,255,255,.75), 0 0 110px rgba(255,255,255,.4); }
-  #logo em { font-style:normal; color:var(--g); text-shadow:0 0 30px rgba(25,224,106,.9), 0 0 120px rgba(25,224,106,.6); }
-  #tag { color:#fff; font:800 46px 'Inter Display'; letter-spacing:.62em; white-space:nowrap; text-shadow:0 0 24px rgba(255,255,255,.6); }
-  #sub { color:#8fa399; font:600 40px 'Inter'; letter-spacing:.02em; white-space:nowrap; }
+  /* ---------- E : page d'accueil réelle ---------- */
+  #sE { background:var(--nuit); }
+  #hero { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform-origin:40% 40%; will-change:transform,filter; }
+  #sweep { position:absolute; top:-20%; left:0; width:340px; height:140%; background:linear-gradient(90deg, transparent, rgba(160,210,255,.28), transparent); transform:skewX(-18deg); }
+
+  /* ---------- F : logo final ---------- */
+  #sF { background:radial-gradient(1200px 700px at 50% 42%, #0b2a6e 0%, var(--nuit) 55%, #000 100%); }
+  #glowF { width:1600px; height:760px; margin:-380px 0 0 -800px; background:radial-gradient(ellipse, rgba(30,167,255,.4) 0%, rgba(11,108,255,.1) 42%, transparent 68%); }
+  #logo { display:flex; align-items:center; gap:36px; }
+  #logo .logotxt { font-size:250px; text-shadow:0 0 40px rgba(180,215,255,.5), 0 0 130px rgba(30,167,255,.45); }
+  #logo svg { filter:drop-shadow(0 0 34px rgba(30,167,255,.9)); }
+  #tag { color:#fff; font:700 44px 'Inter Display'; letter-spacing:.5em; white-space:nowrap; text-shadow:0 0 24px rgba(150,200,255,.6); }
+  #url { font:800 58px 'Inter Display'; letter-spacing:-.01em; color:#fff; background:var(--bleu2); padding:16px 54px 20px; border-radius:22px; white-space:nowrap;
+    box-shadow:0 0 70px rgba(11,108,255,.85), inset 0 2px 0 rgba(255,255,255,.3); }
+  #sub { color:#9db1d8; font:600 34px 'Inter'; white-space:nowrap; }
   .shut { position:absolute; top:-10%; width:150px; height:120%; border-radius:50%; background:#000;
-    box-shadow:0 0 0 3px rgba(190,205,197,.3), inset 0 0 40px rgba(255,255,255,.1); }
+    box-shadow:0 0 0 3px rgba(120,170,255,.35), inset 0 0 40px rgba(120,170,255,.15); }
 
   #flash { position:absolute; inset:0; background:#fff; opacity:0; pointer-events:none; }
-  #vig { position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(0,0,0,.5) 100%); }
+  #vig { position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(0,0,0,.5) 100%); }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <radialGradient id="halo" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#36b6ff"/><stop offset="1" stop-color="#0b6cff"/></radialGradient>
+  <!-- ballon du logo du site (src/components/Logo.tsx) -->
+  <symbol id="ballon" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="17" fill="url(#halo)"/>
+    <path d="M20 11l7 5-2.7 8.3h-8.6L13 16z" fill="#050d22"/>
+    <path d="M20 11V4M27 16l6.5-2.5M24.3 24.3l4.2 6M15.7 24.3l-4.2 6M13 16l-6.5-2.5" stroke="#050d22" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</defs></svg>
+
 <div id="stage">
 
   <div class="scene" id="sA">
     <div class="abs" id="phone">
-      <div id="phoneBody">
-        <div class="notch"></div>
-        <div class="bar"><span>Foot<b>Pro</b></span><span class="pill">● Profil vérifié</span></div>
-        <div class="hero">
-          <div class="ava">KM</div>
-          <div><h3>Kévin Mbala</h3><p>Attaquant · 19 ans · Droitier</p>
-            <div class="tags"><span>Disponible</span><span>1,84 m</span></div></div>
-        </div>
-        <div class="stats"><div><b>24</b><i>Matchs</i></div><div><b>17</b><i>Buts</i></div><div><b>9</b><i>Passes D.</i></div></div>
-        <div class="lbl">Vidéos</div>
-        <div class="vids"><div class="vid v1"></div><div class="vid v2"></div><div class="vid v3"></div><div class="vid v4"></div><div class="vid v5"></div><div class="vid v6"></div></div>
-        <div class="seen">👀 Vu par 12 clubs cette semaine</div>
-      </div>
-      <div class="abs card" id="c1"><small>Nouveau message</small><span>Un club veut te voir à l'essai</span></div>
-      <div class="abs card" id="c2"><small>Statistiques</small><span>17 buts · 9 passes décisives</span></div>
-      <div class="abs card" id="c3"><small>Agent</small><span>« Profil ajouté à mes favoris »</span></div>
+      <div id="phoneBody"><div id="screen">
+        <img id="scr1" src="assets/ecran-accueil.jpg" alt="">
+        <img id="scr2" src="assets/ecran-joueurs.jpg" alt="">
+        <div id="glare"></div><div id="island"></div>
+      </div></div>
+      <div class="abs fly" id="f1" style="width:200px"><img src="assets/carte1.jpg" alt=""></div>
+      <div class="abs fly" id="f2" style="width:200px"><img src="assets/carte5.jpg" alt=""></div>
+      <div class="abs fly" id="f3" style="width:330px"><img src="assets/score.jpg" alt=""></div>
+      <div class="abs fly" id="f4" style="width:200px"><img src="assets/carte3.jpg" alt=""></div>
     </div>
   </div>
 
   <div class="scene" id="sB">
     <div class="abs ring" id="ring1"></div>
     <div class="abs ring" id="ring2"></div>
-    <div class="abs" id="chip">
-      <svg width="190" height="190" viewBox="0 0 100 100" fill="none" stroke="#03150a" stroke-width="5" stroke-linejoin="round">
-        <circle cx="50" cy="50" r="42"/>
-        <polygon points="50,33 66,45 60,64 40,64 34,45" fill="#03150a"/>
-        <path d="M50 33V9M66 45l22-8M60 64l14 20M40 64L26 84M34 45l-22-8"/>
-      </svg>
-    </div>
+    <div class="abs" id="ball"><svg width="340" height="340"><use href="#ballon"/></svg></div>
+    <div class="abs logotxt" id="word" style="font-size:230px">FOOT<b>PRO</b></div>
   </div>
 
   <div class="scene" id="sC"><div id="camC">
-    <div class="abs w" id="k1" style="font-size:250px">Ton<span class="box">profil.</span></div>
-    <div class="abs w" id="k2" style="font-size:270px">Tes<span class="gbox">stats.</span></div>
-    <div class="abs w" id="k3" style="font-size:250px">Tes<span class="box">vidéos.</span></div>
+    <div class="abs w" id="k1" style="font-size:200px">Votre<br><span class="box">profil.</span></div>
+    <div class="abs shot" id="p1" style="width:440px;height:760px"><img src="assets/profil.jpg" alt=""></div>
+    <div class="abs w" id="k2" style="font-size:190px">Votre<br><span class="box n">parcours.</span></div>
+    <div class="abs shot" id="p2" style="width:470px;height:690px"><img src="assets/parcours.jpg" alt=""></div>
+    <div class="abs w" id="k3" style="font-size:200px">Votre<br><span class="box">score.</span></div>
+    <div class="abs shot" id="p3" style="width:640px"><img src="assets/score.jpg" alt=""></div>
   </div></div>
 
   <div class="scene" id="sD"><div id="camD">
-    <div class="abs w n1" id="d1" style="font-size:210px">Les clubs</div>
-    <div class="abs w n2" id="d2" style="font-size:170px">et les agents</div>
-    <div class="abs w n3" id="d3" style="font-size:280px">te trouvent.</div>
+    <div class="abs w n1" id="d1" style="font-size:150px">Joueurs.</div>
+    <div class="abs w n2" id="d2" style="font-size:150px">Agents.</div>
+    <div class="abs w n3" id="d3" style="font-size:150px">Clubs.</div>
+    <div class="abs" id="bar"></div>
+    <div class="abs w n4" id="d4" style="font-size:158px">Une seule plateforme.</div>
   </div></div>
 
   <div class="scene" id="sE">
-    <div class="abs" id="glowE"></div>
+    <img id="hero" src="assets/accueil-ordi.jpg" alt="">
+    <div id="sweep"></div>
+  </div>
+
+  <div class="scene" id="sF">
+    <div class="abs" id="glowF"></div>
     <div class="abs" id="logo">
-      <svg width="200" height="200" viewBox="0 0 100 100" fill="none" stroke="#19e06a" stroke-width="5" stroke-linejoin="round" style="filter:drop-shadow(0 0 22px rgba(25,224,106,.9))">
-        <circle cx="50" cy="50" r="42"/>
-        <polygon points="50,33 66,45 60,64 40,64 34,45" fill="#19e06a"/>
-        <path d="M50 33V9M66 45l22-8M60 64l14 20M40 64L26 84M34 45l-22-8"/>
-      </svg>
-      <span>Foot<em>Pro</em></span>
+      <svg width="230" height="230"><use href="#ballon"/></svg>
+      <span class="logotxt">FOOT<b>PRO</b></span>
     </div>
-    <div class="abs" id="tag">FAIS-TOI REPÉRER</div>
-    <div class="abs" id="sub">Joueurs · Agents · Clubs — le réseau qui révèle les talents</div>
+    <div class="abs" id="tag">VOTRE TALENT MÉRITE D’ÊTRE VU</div>
+    <div class="abs" id="url">footpro.site</div>
+    <div class="abs" id="sub">Joueurs · Agents · Clubs — réunis sur une seule plateforme</div>
     <div id="shutters"></div>
   </div>
 
@@ -149,7 +146,7 @@
 </div>
 
 <script>
-const DURATION = 16;
+const DURATION = 20.5;
 const $ = id => document.getElementById(id);
 const clamp = (x,a=0,b=1) => Math.min(b,Math.max(a,x));
 const p = (t,a,b) => clamp((t-a)/(b-a));            // progression 0..1 entre a et b
@@ -157,115 +154,154 @@ const lerp = (a,b,k) => a+(b-a)*k;
 const eOut = k => 1-Math.pow(1-k,4);
 const eIn = k => k*k*k;
 const eIO = k => k<.5 ? 4*k*k*k : 1-Math.pow(-2*k+2,3)/2;
-const eBack = k => { const c=2.2; return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2); };
+const eBack = k => { const c=1.9; return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2); };
 const show = (el,on) => { el.style.opacity = on?1:0; el.style.visibility = on?'visible':'hidden'; };
 const T = (el,s) => el.style.transform = s;
+
+// repères de montage (secondes) — calés sur la voix off
+const A=0, B=4.4, C=6.0, D=9.4, E=13.0, F=16.0;
 
 const sh = $('shutters');
 for (let i=0;i<7;i++){ const d=document.createElement('div'); d.className='shut'; sh.appendChild(d); }
 
 // mot qui « claque » : arrive énorme et flou, se pose, puis part
 function slam(el,t,tin,tout,x,y,rot,dirx){
-  const a=p(t,tin,tin+.28), o=p(t,tout,tout+.22);
-  const on = t>=tin && t<tout+.22;
+  const a=p(t,tin,tin+.28), o=p(t,tout,tout+.2);
+  const on = t>=tin && t<tout+.2;
   el.style.visibility = on?'visible':'hidden';
   if(!on){ el.style.opacity=0; return; }
-  const sc = lerp(3.2,1,eOut(a)) * lerp(1,.82,eIn(o));
-  const hold = 1 + (t-tin)*.035;
+  const sc = lerp(2.8,1,eOut(a)) * lerp(1,.85,eIn(o)) * (1+(t-tin)*.03);
   el.style.opacity = clamp(a*3) * (1-o);
-  el.style.filter = `blur(${lerp(26,0,eOut(a)) + o*22}px)`;
-  T(el,`translate(-50%,-50%) translate(${x + dirx*eIn(o)*900}px,${y}px) rotate(${lerp(rot*3,rot,eOut(a))}deg) scale(${sc*hold})`);
+  el.style.filter = `blur(${lerp(24,0,eOut(a)) + o*20}px)`;
+  T(el,`translate(-50%,-50%) translate(${x + dirx*eIn(o)*800}px,${y}px) rotate(${lerp(rot*3,rot,eOut(a))}deg) scale(${sc})`);
+}
+// carte du site qui glisse en 3D à côté du mot
+function shot(el,t,tin,tout,x,y,ry){
+  const a=eOut(p(t,tin+.08,tin+.55)), o=eIn(p(t,tout,tout+.2));
+  const on = t>=tin+.08 && t<tout+.2;
+  el.style.visibility = on?'visible':'hidden';
+  if(!on){ el.style.opacity=0; return; }
+  el.style.opacity = clamp(a*2.5)*(1-o);
+  el.style.filter = `blur(${lerp(14,0,a)+o*16}px)`;
+  T(el,`translate(-50%,-50%) translate3d(${x+lerp(700,0,a)-o*300}px,${y+lerp(60,0,a)}px,0) rotateY(${lerp(ry*3,ry,a)+(t-tin)*-2}deg) rotateX(${lerp(14,4,a)}deg) rotateZ(${lerp(8,2,a)}deg) scale(1.18)`);
 }
 
 function render(t){
   // ---------- flashs de transition ----------
-  const cuts=[3.6,5.4,8.6,11.5];
-  let f=0; for(const c of cuts){ const d=t-c; if(d>=-.05 && d<.3) f=Math.max(f, d<0 ? .5 : 1-d/.3); }
-  $('flash').style.opacity = f*.92;
+  let f=0; for(const c of [B,C,D,E,F]){ const d=t-c; if(d>=-.05 && d<.3) f=Math.max(f, d<0 ? .5 : 1-d/.3); }
+  $('flash').style.opacity = f*.9;
 
-  // ---------- A : téléphone (0 → 3.6) ----------
-  const A=$('sA'); show(A, t<3.6);
-  if(t<3.6){
-    const k=p(t,0,3.6), zin=eIn(p(t,2.5,3.6));
-    const ry = lerp(-58,24,eIO(k)) , rx = lerp(34,8,eIO(k)), rz = lerp(-16,5,eIO(k));
-    const sc = lerp(.6,1.22,eOut(p(t,0,1.6))) * lerp(1,5.2,zin);
-    const ty = lerp(40,0,eOut(p(t,0,1.4))) + zin*1150;   // plonge vers l'avatar
-    T($('phone'),`translate3d(${zin*520}px,${ty}px,0) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})`);
-    $('phone').style.filter = `blur(${zin*14}px)`;
-    const cards=[['c1',-430,-230,0.9],['c2',150,40,1.25],['c3',-420,170,1.6]];
-    for(const [id,x,y,st] of cards){
-      const a=eBack(p(t,st,st+.5)), el=$(id);
-      el.style.opacity = clamp(p(t,st,st+.2)) * (1-p(t,2.6,3.0));
-      T(el,`translate3d(${x}px,${y + Math.sin(t*2.2+x)*8}px,${lerp(0,170,a)}px) scale(${lerp(.5,1,a)})`);
+  // ---------- A : téléphone (0 → 4.4) ----------
+  show($('sA'), t<B);
+  if(t<B){
+    const k=p(t,0,B), zin=eIn(p(t,3.5,B));
+    const ry = lerp(-56,22,eIO(k)), rx = lerp(30,7,eIO(k)), rz = lerp(-14,4,eIO(k));
+    const sc = lerp(.6,1.2,eOut(p(t,0,1.6))) * lerp(1,4.6,zin);
+    T($('phone'),`translate3d(${zin*-80}px,${lerp(50,0,eOut(p(t,0,1.4))) + zin*260}px,0) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})`);
+    $('phone').style.filter = `blur(${zin*12}px)`;
+    // défilement de l'accueil, puis passage à la recherche de joueurs
+    T($('scr1'),`translateY(${-eIO(p(t,1.1,2.2))*560}px)`);
+    const sw=eIO(p(t,2.2,2.5));
+    T($('scr2'),`translate(${lerp(100,0,sw)}%,${-eIO(p(t,2.5,4.2))*1000}px)`);
+    $('scr1').style.opacity = 1-sw*.6;
+    // vraies cartes joueurs qui sortent de l'écran
+    const cards=[['f1',-420,-150,1.3,-14],['f2',235,-240,1.6,12],['f3',255,150,2.0,10],['f4',-430,210,2.3,-10]];
+    for(const [id,x,y,st,r] of cards){
+      const a=eBack(p(t,st,st+.55)), el=$(id);
+      el.style.opacity = clamp(p(t,st,st+.18)) * (1-p(t,3.5,3.85));
+      T(el,`translate(-50%,-50%) translate3d(${lerp(0,x,a)}px,${lerp(0,y,a) + Math.sin(t*2.1+x)*9}px,${lerp(0,210,a)}px) rotateY(${lerp(0,r,a)}deg) scale(${lerp(.3,1,a)})`);
     }
   }
 
-  // ---------- B : pastille logo (3.6 → 5.4) ----------
-  const B=$('sB'); show(B, t>=3.6 && t<5.4);
-  if(t>=3.6 && t<5.4){
-    const k=p(t,3.6,5.4);
-    const sc = lerp(3.4,1.35,eOut(p(t,3.6,4.2))) * lerp(1,.06,eIn(p(t,5.0,5.4)));
-    T($('chip'),`translate3d(0,0,0) rotateY(${lerp(-200,540,eIO(k))}deg) rotateX(${Math.sin(k*6)*16}deg) rotateZ(${lerp(-18,0,eOut(k))}deg) scale(${sc})`);
-    $('chip').style.filter=`blur(${lerp(18,0,eOut(p(t,3.6,4.0)))}px)`;
-    [['ring1',3.85],['ring2',4.3]].forEach(([id,st])=>{
+  // ---------- B : logo (4.4 → 6.0) ----------
+  show($('sB'), t>=B && t<C);
+  if(t>=B && t<C){
+    const k=p(t,B,C), open=eIO(p(t,5.0,5.45)), out=eIn(p(t,C-.3,C));
+    const sc = lerp(3.2,1,eOut(p(t,B,B+.6))) * lerp(1,.72,open);
+    T($('ball'),`translate(-50%,-50%) translateX(${-open*470}px) rotateY(${lerp(-200,360,eOut(p(t,B,5.2)))}deg) rotateZ(${lerp(-25,0,eOut(k))}deg) scale(${sc*(1+out*2)})`);
+    $('ball').style.filter=`blur(${lerp(18,0,eOut(p(t,B,B+.4)))+out*14}px)`;
+    const W=$('word');
+    W.style.opacity = open*(1-out);
+    W.style.clipPath = `inset(-20% ${lerp(100,-10,open)}% -20% -10%)`;
+    T(W,`translate(-50%,-50%) translateX(${lerp(60,150,open)}px) scale(${1+out*.6})`);
+    W.style.filter=`blur(${out*14}px)`;
+    [['ring1',B+.2],['ring2',B+.6]].forEach(([id,st])=>{
       const a=p(t,st,st+.9), el=$(id);
       el.style.opacity = a>0 ? (1-a) : 0;
-      T(el,`rotateX(68deg) scale(${lerp(.3,2.6,eOut(a))})`);
+      T(el,`rotateX(68deg) scale(${lerp(.3,2.8,eOut(a))})`);
     });
   }
 
-  // ---------- C : typo claire (5.4 → 8.6) ----------
-  const C=$('sC'); show(C, t>=5.4 && t<8.6);
-  if(t>=5.4 && t<8.6){
-    const k=p(t,5.4,8.6);
-    T($('camC'),`rotate(${lerp(-2.5,2.5,k)}deg) scale(${lerp(1,1.08,k)})`);
-    slam($('k1'),t,5.5,6.6,0,-10,-7,-1);
-    slam($('k2'),t,6.7,7.5,0,10,5,1);
-    slam($('k3'),t,7.6,8.6,0,0,-4,-1);
+  // ---------- C : typo claire + cartes réelles (6.0 → 9.4) ----------
+  show($('sC'), t>=C && t<D);
+  if(t>=C && t<D){
+    const k=p(t,C,D);
+    T($('camC'),`rotate(${lerp(-1.6,1.6,k)}deg) scale(${lerp(1,1.06,k)})`);
+    slam($('k1'),t,6.12,7.02,-420,0,-5,-1);  shot($('p1'),t,6.12,7.02,520,10,-16);
+    slam($('k2'),t,7.14,7.88,-380,0,4,-1);   shot($('p2'),t,7.14,7.88,560,10,-14);
+    slam($('k3'),t,8.0,9.4,-430,0,-4,-1);    shot($('p3'),t,8.0,9.4,500,0,-14);
   }
 
-  // ---------- D : néon (8.6 → 11.5) ----------
-  const D=$('sD'); show(D, t>=8.6 && t<11.5);
-  if(t>=8.6 && t<11.5){
-    const k=p(t,8.6,11.5);
-    T($('camD'),`scale(${lerp(1.06,.96,k)}) rotate(${lerp(1.5,-1.5,k)}deg)`);
-    const fl = s => (t-s<.34 && Math.floor((t-s)*30)%3===1) ? .35 : 1;   // scintillement à l'allumage
-    const neon=(id,st,x,y,fromx)=>{ const el=$(id), a=eOut(p(t,st,st+.32));
+  // ---------- D : néon (9.4 → 13.0) ----------
+  const Dn=$('sD'); show(Dn, t>=D && t<E);
+  if(t>=D && t<E){
+    const k=p(t,D,E);
+    T($('camD'),`scale(${lerp(1.05,.97,k)}) rotate(${lerp(1.2,-1.2,k)}deg)`);
+    const fl = s => (t-s<.3 && Math.floor((t-s)*30)%3===1) ? .35 : 1;   // scintillement à l'allumage
+    const up = eIO(p(t,11.5,11.85));                                    // les trois mots remontent
+    const neon=(id,st,x,y,fx,fy,s0)=>{ const el=$(id), a=eOut(p(t,st,st+.3));
       el.style.opacity = t>=st ? fl(st) : 0;
       el.style.filter=`blur(${lerp(20,0,a)}px)`;
-      T(el,`translate(-50%,-50%) translate(${x+lerp(fromx,0,a)}px,${y}px) scale(${lerp(1.5,1,a)})`); };
-    neon('d1',8.85,-330,-300,-700);
-    neon('d2',9.5,250,-90,800);
-    neon('d3',10.15,0,190,0);
-    const out=eIn(p(t,11.15,11.5));
-    D.style.filter = `blur(${out*18}px)`; T(D,`scale(${1+out*.6})`);
-  } else { D.style.filter=''; T(D,''); }
+      T(el,`translate(-50%,-50%) translate(${x+lerp(fx,0,a)}px,${y+lerp(fy,0,a)}px) scale(${lerp(s0,1,a)})`); };
+    const y3=lerp(-10,-170,up);
+    neon('d1',9.55,-600,y3,-500,0,1.6);
+    neon('d2',10.32,0,y3,0,-300,1.6);
+    neon('d3',11.1,560,y3,500,0,1.6);
+    const b=eOut(p(t,11.6,12.0)); $('bar').style.opacity=b; T($('bar'),`translateY(-40px) scaleX(${b})`);
+    neon('d4',11.75,0,120,0,90,1.25);
+    const out=eIn(p(t,E-.3,E));
+    Dn.style.filter = `blur(${out*18}px)`; T(Dn,`scale(${1+out*.5})`);
+  } else { Dn.style.filter=''; T(Dn,''); }
 
-  // ---------- E : logo final (11.5 → 16) ----------
-  const E=$('sE'); show(E, t>=11.5);
-  if(t>=11.5){
-    const a=eOut(p(t,12.0,12.7));
+  // ---------- E : page d'accueil réelle du site (13.0 → 16.0) ----------
+  show($('sE'), t>=E && t<F);
+  if(t>=E && t<F){
+    const a=eOut(p(t,E,E+.7)), out=eIn(p(t,F-.35,F));
+    T($('hero'),`scale(${lerp(1.7,1.27,a) + p(t,E,F)*.1 + out*.5})`);
+    $('hero').style.filter=`blur(${lerp(22,0,a)+out*16}px) brightness(${1.06+out*.5})`;
+    const s=p(t,E+.5,E+1.7);
+    $('sweep').style.left = lerp(-400,2100,eIO(s))+'px';
+    $('sweep').style.opacity = s>0&&s<1 ? 1 : 0;
+  }
+
+  // ---------- F : logo final (16.0 → 20.5) ----------
+  const Fn=$('sF'); show(Fn, t>=F);
+  if(t>=F){
+    const a=eOut(p(t,F+.45,F+1.15));
     const L=$('logo');
-    L.style.opacity = clamp(p(t,12.0,12.25));
+    L.style.opacity = clamp(p(t,F+.45,F+.7));
     L.style.filter = `blur(${lerp(30,0,a)}px)`;
-    T(L,`translate(-50%,-50%) translateY(-70px) scale(${lerp(1.7,1,a) * (1+p(t,12.7,16)*.045)})`);
-    $('glowE').style.opacity = a * (.75 + Math.sin(t*3)*.12);
-    T($('glowE'),`translateY(-60px) scale(${lerp(.4,1,a)})`);
-    const b=eOut(p(t,12.95,13.6));
+    T(L,`translate(-50%,-50%) translateY(-150px) scale(${lerp(1.7,1,a) * (1+p(t,F+1.1,DURATION)*.04)})`);
+    $('glowF').style.opacity = a * (.8 + Math.sin(t*3)*.12);
+    T($('glowF'),`translateY(-140px) scale(${lerp(.4,1,a)})`);
+    const b=eOut(p(t,F+1.0,F+1.6));
     $('tag').style.opacity=b;
-    $('tag').style.letterSpacing = lerp(1.5,.62,b)+'em';
-    T($('tag'),`translate(-50%,-50%) translate(.31em,130px)`);
-    const c=eOut(p(t,13.7,14.3));
-    $('sub').style.opacity=c;
-    T($('sub'),`translate(-50%,-50%) translateY(${lerp(265,240,c)}px)`);
+    $('tag').style.letterSpacing = lerp(1.3,.5,b)+'em';
+    T($('tag'),`translate(-50%,-50%) translate(.25em,45px)`);
+    const c=eBack(p(t,F+1.5,F+2.0));
+    $('url').style.opacity=clamp(p(t,F+1.5,F+1.7));
+    T($('url'),`translate(-50%,-50%) translateY(205px) scale(${lerp(.6,1,c)})`);
+    const d=eOut(p(t,F+2.2,F+2.8));
+    $('sub').style.opacity=d;
+    T($('sub'),`translate(-50%,-50%) translateY(${lerp(360,335,d)}px)`);
     // volets verticaux qui balaient l'écran avant le logo
-    [...sh.children].forEach((d,i)=>{
-      const s=p(t,11.5+i*.035,12.35+i*.035);
-      d.style.left = lerp(-200-i*40, 2100, eIO(s))+'px';
-      d.style.opacity = s>0&&s<1 ? 1 : 0;
-      d.style.width = lerp(60,190,Math.sin(s*Math.PI))+'px';
+    [...sh.children].forEach((el,i)=>{
+      const s=p(t,F+i*.035,F+.85+i*.035);
+      el.style.left = lerp(-200-i*40, 2100, eIO(s))+'px';
+      el.style.opacity = s>0&&s<1 ? 1 : 0;
+      el.style.width = lerp(60,190,Math.sin(s*Math.PI))+'px';
     });
-    E.style.filter = `brightness(${1-p(t,15.5,16)})`;
+    Fn.style.filter = `brightness(${1-p(t,DURATION-.5,DURATION)})`;
   }
 }
 
