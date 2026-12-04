@@ -6,7 +6,7 @@ Usage : stats.py DOSSIER [--carriere]   (DOSSIER : fichiers de /players?league&s
 import glob, json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from charge import iso
-RENOMME = {(x['ancien'], x['pays']): x['nouveau'] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'logos', 'plan2.json')))}
+RENOMME = {(x['ancien'], x['pays']): x['nouveau'] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'logos', 'plan2.json')))}
 
 PROJET = 'hokowxzyzquurnfnembq'
 
@@ -70,7 +70,7 @@ with d as (select * from jsonb_to_recordset($J${jc}$J$::jsonb) x(j uuid, s int, 
 g as (select j, s, clubc, max(iso) iso, (array_agg(comp order by m desc))[1] comp, sum(m) m, sum(b) b, sum(p) p, sum(min) mi from d group by j, s, clubc)
 insert into public.joueurs_carriere (joueur_id, club, pays, division, annee_debut, annee_fin, matchs, buts, passes, minutes)
 select g.j, g.clubc, g.iso, g.comp, g.s, g.s + 1, g.m, g.b, g.p, nullif(g.mi, 0) from g
- where not exists (select 1 from public.joueurs_carriere k where k.joueur_id = g.j and k.annee_debut = g.s)
+ where not exists (select 1 from public.joueurs_carriere k where k.joueur_id = g.j and (k.annee_debut = g.s or (k.annee_debut <= g.s and k.annee_fin > g.s)))
    and (select count(*) from public.joueurs_carriere k where k.joueur_id = g.j) < 25;"""
         sql(q)
         print('stats', min(i + 2000, len(S)), '/', len(S), flush=True)
