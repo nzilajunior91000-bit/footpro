@@ -3,7 +3,7 @@
 import hashlib, io, json, os, re, secrets, sys, time, urllib.parse, urllib.request
 from PIL import Image, ImageOps
 PROJET = 'hokowxzyzquurnfnembq'
-UA = {'User-Agent': 'PhotoLicenseChecker/1.0 (non-commercial batch, low rate)'}
+UA = {'User-Agent': 'FootProPhotos/1.0 (https://footpro.site; parteneriat.footpro@gmail.com) python-urllib'}
 FONCTION = f'https://{PROJET}.supabase.co/functions/v1/photo-joueur'
 LIMITE = int(sys.argv[1]) if len(sys.argv) > 1 else 10**9
 
@@ -24,15 +24,16 @@ def vignette(nom, larg):
     return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/500px-{q}' + ('.jpg' if f.lower().endswith(('.tif', '.tiff', '.svg')) else '')
 
 def telecharge(url):
-    for essai in range(8):
+    for essai in range(30):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404: return None
-            time.sleep(int(e.headers.get('retry-after') or 10) + 3 * essai)
+            attente = min(int(e.headers.get('retry-after') or 30), 900) + 5
+            print('pause wikimedia', e.code, attente, 's', flush=True); time.sleep(attente)
         except Exception:
-            time.sleep(10)
+            time.sleep(15)
     return None
 
 def portrait(octets):
@@ -60,7 +61,7 @@ def main():
     for i in range(0, len(a_faire), 25):
         lot = a_faire[i:i + 25]
         jetons = {m['id']: secrets.token_urlsafe(36) for m, _, _ in lot}
-        vals = ','.join(f"('{hashlib.sha256(t.encode()).hexdigest()}','{j}',now()+interval '30 minutes')" for j, t in jetons.items())
+        vals = ','.join(f"('{hashlib.sha256(t.encode()).hexdigest()}','{j}',now()+interval '6 hours')" for j, t in jetons.items())
         sql(f'insert into outils.jetons_photo (empreinte, joueur_id, expire_le) values {vals}')
         credits = []
         for m, nom, li in lot:
@@ -75,7 +76,7 @@ def main():
             credits.append({'j': m['id'], 'c': chemin, 'a': li['auteur'], 'l': li['lic'], 'u': li.get('url') or None,
                             's': 'https://commons.wikimedia.org/wiki/File:' + urllib.parse.quote(nom.replace(' ', '_'))})
             fait[m['id']] = chemin
-            time.sleep(1)
+            time.sleep(6)
         if credits:
             js = json.dumps(credits, ensure_ascii=False).replace('$J$', '')
             sql(f"""with d as (select * from jsonb_to_recordset($J${js}$J$::jsonb) x(j uuid, c text, a text, l text, u text, s text))
