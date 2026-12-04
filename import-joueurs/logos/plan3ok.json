@@ -1,0 +1,2630 @@
+[
+{
+"ancien": "Real Sociedad",
+"pays": "ES",
+"nouveau": "Real Sociedad de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "F.C. Lorient",
+"pays": "FR",
+"nouveau": "FC Lorient",
+"pays_logo": "FR"
+},
+{
+"ancien": "Bologna F.C. 1909",
+"pays": "IT",
+"nouveau": "Bologna FC 1909",
+"pays_logo": "IT"
+},
+{
+"ancien": "Ullensaker/Kisa IL",
+"pays": "NO",
+"nouveau": "Ullensaker/Kisa Idrettslag",
+"pays_logo": "NO"
+},
+{
+"ancien": "Cercle Brugge K.S.V.",
+"pays": "BE",
+"nouveau": "Cercle Bruges KSV",
+"pays_logo": "BE"
+},
+{
+"ancien": "Sporting CP",
+"pays": "PT",
+"nouveau": "Sporting Clube de Portugal",
+"pays_logo": "PT"
+},
+{
+"ancien": "AC Arles",
+"pays": "FR",
+"nouveau": "Athlétic Club arlésien",
+"pays_logo": "FR"
+},
+{
+"ancien": "Montpellier Hérault Sport Club",
+"pays": "FR",
+"nouveau": "Montpellier Hérault SC",
+"pays_logo": "FR"
+},
+{
+"ancien": "Feyenoord Rotterdam",
+"pays": null,
+"nouveau": "Feyenoord",
+"pays_logo": "NL"
+},
+{
+"ancien": "Villarreal CF",
+"pays": "ES",
+"nouveau": "Villarreal Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "Villarreal CF B",
+"pays": "ES",
+"nouveau": "Villarreal Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "FC Utrecht",
+"pays": null,
+"nouveau": "FC Utrecht",
+"pays_logo": "NL"
+},
+{
+"ancien": "Schalke 04",
+"pays": "DE",
+"nouveau": "FC Schalke 04",
+"pays_logo": "DE"
+},
+{
+"ancien": "R.S.C. Anderlecht",
+"pays": "BE",
+"nouveau": "RSC Anderlecht",
+"pays_logo": "BE"
+},
+{
+"ancien": "Osasuna B",
+"pays": "ES",
+"nouveau": "Osasuna Promesas",
+"pays_logo": "ES"
+},
+{
+"ancien": "Oud-Heverlee Leuven",
+"pays": "BE",
+"nouveau": "Oud-Heverlee Louvain",
+"pays_logo": "BE"
+},
+{
+"ancien": "K.S.K. Heist",
+"pays": "BE",
+"nouveau": "KSK Heist",
+"pays_logo": "BE"
+},
+{
+"ancien": "R.C. Lens",
+"pays": "FR",
+"nouveau": "RC Lens",
+"pays_logo": "FR"
+},
+{
+"ancien": "G.D. Tourizense",
+"pays": "PT",
+"nouveau": "Grupo Desportivo Tourizense",
+"pays_logo": "PT"
+},
+{
+"ancien": "Vitória S.C.",
+"pays": "PT",
+"nouveau": "Vitória Sport Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "Foot club de Pau",
+"pays": "FR",
+"nouveau": "Pau Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "RCD Espanyol de Barcelona",
+"pays": "ES",
+"nouveau": "Real Club Deportivo Espanyol de Barcelona",
+"pays_logo": "ES"
+},
+{
+"ancien": "Galatasaray S.K.",
+"pays": "TR",
+"nouveau": "Galatasaray",
+"pays_logo": "TR"
+},
+{
+"ancien": "US Sassuolo Calcio",
+"pays": "IT",
+"nouveau": "Unione Sportiva Sassuolo Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "KF Besa Kavajë",
+"pays": "AL",
+"nouveau": "KS Besa",
+"pays_logo": "AL"
+},
+{
+"ancien": "RCD Mallorca",
+"pays": "ES",
+"nouveau": "Real Club Deportivo Mallorca",
+"pays_logo": "ES"
+},
+{
+"ancien": "Gençlerbirliği S.K.",
+"pays": "TR",
+"nouveau": "Gençlerbirliği SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Fenerbahçe Istanbul",
+"pays": "TR",
+"nouveau": "Fenerbahçe",
+"pays_logo": "TR"
+},
+{
+"ancien": "KF Teuta Durrës",
+"pays": "AL",
+"nouveau": "KS Teuta",
+"pays_logo": "AL"
+},
+{
+"ancien": "Tromsø IL",
+"pays": "NO",
+"nouveau": "Tromsø Idrettslag",
+"pays_logo": "NO"
+},
+{
+"ancien": "Fatih Karagümrük S.K.",
+"pays": "TR",
+"nouveau": "Fatih Karagümrük SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Beşiktaş J.K.",
+"pays": "TR",
+"nouveau": "Beşiktaş",
+"pays_logo": "TR"
+},
+{
+"ancien": "İstanbul Başakşehir F.K.",
+"pays": "TR",
+"nouveau": "İstanbul Başakşehir FK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Gaziantep F.K.",
+"pays": "TR",
+"nouveau": "Gaziantep FK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Sarpsborg 08 FF",
+"pays": "NO",
+"nouveau": "Sarpsborg 08 Fotballforening",
+"pays_logo": "NO"
+},
+{
+"ancien": "Amed S.F.K.",
+"pays": "TR",
+"nouveau": "Amed SFK",
+"pays_logo": "TR"
+},
+{
+"ancien": "A.C. Perugia Calcio",
+"pays": "IT",
+"nouveau": "AC Perugia Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "Real Valladolid",
+"pays": "ES",
+"nouveau": "Real Valladolid Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "Palermo F.C.",
+"pays": "IT",
+"nouveau": "Palermo FC",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.S. Nancy-Lorraine",
+"pays": "FR",
+"nouveau": "AS Nancy-Lorraine",
+"pays_logo": "FR"
+},
+{
+"ancien": "K.R.C. Genk",
+"pays": "BE",
+"nouveau": "KRC Genk",
+"pays_logo": "BE"
+},
+{
+"ancien": "Atlético Madrid",
+"pays": "ES",
+"nouveau": "Atlético de Madrid",
+"pays_logo": "ES"
+},
+{
+"ancien": "Royal Antwerp F.C.",
+"pays": "BE",
+"nouveau": "Young Reds Antwerp",
+"pays_logo": "BE"
+},
+{
+"ancien": "Næsby BK",
+"pays": "DK",
+"nouveau": "Næsby Boldklub",
+"pays_logo": "DK"
+},
+{
+"ancien": "Red Star F.C.",
+"pays": "FR",
+"nouveau": "Red Star FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "Valenciennes F.C.",
+"pays": "FR",
+"nouveau": "Valenciennes FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "Sporting de Gijón",
+"pays": "ES",
+"nouveau": "Real Sporting de Gijón",
+"pays_logo": "ES"
+},
+{
+"ancien": "K.A.S. Eupen",
+"pays": "BE",
+"nouveau": "KAS Eupen",
+"pays_logo": "BE"
+},
+{
+"ancien": "Göztepe S.K.",
+"pays": "TR",
+"nouveau": "Göztepe SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "FC Porto B",
+"pays": "PT",
+"nouveau": "Futebol Clube do Porto B",
+"pays_logo": "PT"
+},
+{
+"ancien": "RB Linense",
+"pays": "ES",
+"nouveau": "Real Balompédica Linense",
+"pays_logo": "ES"
+},
+{
+"ancien": "U.S. Avellino 1912",
+"pays": "IT",
+"nouveau": "US Avellino 1912",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.S. Gubbio 1910",
+"pays": "IT",
+"nouveau": "AS Gubbio 1910",
+"pays_logo": "IT"
+},
+{
+"ancien": "F.C. Annecy",
+"pays": "FR",
+"nouveau": "Football Club d'Annecy",
+"pays_logo": "FR"
+},
+{
+"ancien": "A.V.V. Zeeburgia",
+"pays": null,
+"nouveau": "AVV Zeeburgia",
+"pays_logo": "NL"
+},
+{
+"ancien": "K.V.C. Westerlo",
+"pays": "BE",
+"nouveau": "KVC Westerlo",
+"pays_logo": "BE"
+},
+{
+"ancien": "S.L. Benfica",
+"pays": "PT",
+"nouveau": "Sport Lisboa e Benfica",
+"pays_logo": "PT"
+},
+{
+"ancien": "Royal Charleroi S.C.",
+"pays": "BE",
+"nouveau": "Royal Charleroi SC",
+"pays_logo": "BE"
+},
+{
+"ancien": "Stade Rennais F.C.",
+"pays": "FR",
+"nouveau": "Stade rennais FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "F.C. Copenhagen",
+"pays": "DK",
+"nouveau": "F.C. København",
+"pays_logo": "DK"
+},
+{
+"ancien": "Örebro SK",
+"pays": "SE",
+"nouveau": "Örebro SK Fotboll",
+"pays_logo": "SE"
+},
+{
+"ancien": "Karlslunds IF HFK",
+"pays": "SE",
+"nouveau": "Karlslunds IF FK",
+"pays_logo": "SE"
+},
+{
+"ancien": "IFK Haninge/Brandbergen",
+"pays": "SE",
+"nouveau": "IFK Haninge",
+"pays_logo": "SE"
+},
+{
+"ancien": "UF Mâconnais",
+"pays": "FR",
+"nouveau": "Mâcon 71",
+"pays_logo": "FR"
+},
+{
+"ancien": "U.S. Salernitana 1919",
+"pays": "IT",
+"nouveau": "US Salernitana 1919",
+"pays_logo": "IT"
+},
+{
+"ancien": "FC Girondins de Bordeaux",
+"pays": "FR",
+"nouveau": "Girondins de Bordeaux",
+"pays_logo": "FR"
+},
+{
+"ancien": "Atalanta BC",
+"pays": "IT",
+"nouveau": "Atalanta Bergamasca Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "Altay S.K.",
+"pays": "TR",
+"nouveau": "Altay SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Västerås SK Fotboll",
+"pays": "SE",
+"nouveau": "Västerås SK FK",
+"pays_logo": "SE"
+},
+{
+"ancien": "Kasımpaşa S.K.",
+"pays": "TR",
+"nouveau": "Kasımpaşa SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Rio Ave F.C.",
+"pays": "PT",
+"nouveau": "Rio Ave Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC Famalicão",
+"pays": "PT",
+"nouveau": "Futebol Clube Famalicão",
+"pays_logo": "PT"
+},
+{
+"ancien": "Portimonense S.C.",
+"pays": "PT",
+"nouveau": "Portimonense Sporting Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC Porto",
+"pays": "PT",
+"nouveau": "Futebol Clube do Porto",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC Argeș",
+"pays": "RO",
+"nouveau": "FC Argeș Pitești",
+"pays_logo": "RO"
+},
+{
+"ancien": "Sporting CP B",
+"pays": "PT",
+"nouveau": "Sporting Clube de Portugal B",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC Flora Tallinn",
+"pays": "EE",
+"nouveau": "FC Flora",
+"pays_logo": "EE"
+},
+{
+"ancien": "FC Flora II Tallinn",
+"pays": "EE",
+"nouveau": "FC Flora II",
+"pays_logo": "EE"
+},
+{
+"ancien": "Moreirense F.C.",
+"pays": "PT",
+"nouveau": "Moreirense Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "Boavista F.C.",
+"pays": "PT",
+"nouveau": "Boavista Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "Evian Thonon Gaillard F.C.",
+"pays": "FR",
+"nouveau": "Thonon Évian Grand Genève Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "Altınordu F.K.",
+"pays": "TR",
+"nouveau": "Altınordu FK",
+"pays_logo": "TR"
+},
+{
+"ancien": "İstanbulspor A.Ş.",
+"pays": "TR",
+"nouveau": "İstanbulspor",
+"pays_logo": "TR"
+},
+{
+"ancien": "Kispest-Honvéd FC",
+"pays": "HU",
+"nouveau": "Budapest Honvéd FC",
+"pays_logo": "HU"
+},
+{
+"ancien": "RTS Widzew Łódź",
+"pays": "PL",
+"nouveau": "Widzew Łódź",
+"pays_logo": "PL"
+},
+{
+"ancien": "Empoli FC",
+"pays": "IT",
+"nouveau": "Empoli Football Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "UD Las Palmas",
+"pays": "ES",
+"nouveau": "Unión Deportiva Las Palmas",
+"pays_logo": "ES"
+},
+{
+"ancien": "F.C. Südtirol",
+"pays": "IT",
+"nouveau": "FC Südtirol",
+"pays_logo": "IT"
+},
+{
+"ancien": "NK Olimpija Ljubljana",
+"pays": "SI",
+"nouveau": "Nogometni klub Olimpija",
+"pays_logo": "SI"
+},
+{
+"ancien": "Casa Pia A.C.",
+"pays": "PT",
+"nouveau": "Casa Pia Atlético Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "A.D. Sanjoanense",
+"pays": "PT",
+"nouveau": "Associação Desportiva Sanjoanense",
+"pays_logo": "PT"
+},
+{
+"ancien": "F.C. Paços de Ferreira",
+"pays": "PT",
+"nouveau": "Futebol Clube Paços de Ferreira",
+"pays_logo": "PT"
+},
+{
+"ancien": "Aurillac FC2A",
+"pays": "FR",
+"nouveau": "Aurillac FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "Vendée Luçon Football",
+"pays": "FR",
+"nouveau": "Luçon FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "US Quevilly",
+"pays": "FR",
+"nouveau": "Union sportive Quevilly-Rouen Métropole",
+"pays_logo": "FR"
+},
+{
+"ancien": "US Boulogne",
+"pays": "FR",
+"nouveau": "US Boulogne CO",
+"pays_logo": "FR"
+},
+{
+"ancien": "Strømsgodset TF",
+"pays": "NO",
+"nouveau": "Strømsgodset Toppfotball",
+"pays_logo": "NO"
+},
+{
+"ancien": "FK Haugesund",
+"pays": "NO",
+"nouveau": "Fotballklubben Haugesund",
+"pays_logo": "NO"
+},
+{
+"ancien": "S.L. Benfica B",
+"pays": "PT",
+"nouveau": "Sport Lisboa e Benfica B",
+"pays_logo": "PT"
+},
+{
+"ancien": "Real Betis B",
+"pays": "ES",
+"nouveau": "Real Betis Balompié \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "FC Bayern Munich",
+"pays": "DE",
+"nouveau": "FC Bayern München",
+"pays_logo": "DE"
+},
+{
+"ancien": "U.C. Sampdoria",
+"pays": "IT",
+"nouveau": "UC Sampdoria",
+"pays_logo": "IT"
+},
+{
+"ancien": "Quimper Kerfeunteun F.C.",
+"pays": "FR",
+"nouveau": "Quimper Kerfeunteun Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "Sporting Club Lyon",
+"pays": "FR",
+"nouveau": "Lyon-La Duchère",
+"pays_logo": "FR"
+},
+{
+"ancien": "JA Drancy",
+"pays": "FR",
+"nouveau": "Jeanne d'Arc de Drancy",
+"pays_logo": "FR"
+},
+{
+"ancien": "S.V. Zulte Waregem",
+"pays": "BE",
+"nouveau": "SV Zulte Waregem",
+"pays_logo": "BE"
+},
+{
+"ancien": "Córdoba CF B",
+"pays": "ES",
+"nouveau": "Córdoba Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "Córdoba CF",
+"pays": "ES",
+"nouveau": "Córdoba Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "Ars et Labor Ferrara Calcio",
+"pays": "IT",
+"nouveau": "S.P.A.L.",
+"pays_logo": "IT"
+},
+{
+"ancien": "S.R. Colmar",
+"pays": "FR",
+"nouveau": "Stadium Racing Colmar",
+"pays_logo": "FR"
+},
+{
+"ancien": "Le Puy Foot 43 Auvergne",
+"pays": "FR",
+"nouveau": "Le Puy-en-Velay Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "S.A.S. Épinal",
+"pays": "FR",
+"nouveau": "SAS Épinal",
+"pays_logo": "FR"
+},
+{
+"ancien": "Les Herbiers VF",
+"pays": "FR",
+"nouveau": "Vendée les Herbiers Football",
+"pays_logo": "FR"
+},
+{
+"ancien": "F.C. Hansa Rostock",
+"pays": "DE",
+"nouveau": "Hansa Rostock",
+"pays_logo": "DE"
+},
+{
+"ancien": "Hallescher FC",
+"pays": "DD",
+"nouveau": "Hallescher FC",
+"pays_logo": "DE"
+},
+{
+"ancien": "Angoulême Charente FC",
+"pays": "FR",
+"nouveau": "Angoulême CFC",
+"pays_logo": "FR"
+},
+{
+"ancien": "LASK Linz",
+"pays": "AT",
+"nouveau": "LASK",
+"pays_logo": "AT"
+},
+{
+"ancien": "FC Flora III Tallinn",
+"pays": "EE",
+"nouveau": "Tallinna FC Flora III",
+"pays_logo": "EE"
+},
+{
+"ancien": "S.S. Juve Stabia",
+"pays": "IT",
+"nouveau": "SS Juve Stabia",
+"pays_logo": "IT"
+},
+{
+"ancien": "R.E. Virton",
+"pays": "BE",
+"nouveau": "Royal Excelsior Virton",
+"pays_logo": "BE"
+},
+{
+"ancien": "FK Tønsberg",
+"pays": "NO",
+"nouveau": "Fotballklubben Tønsberg",
+"pays_logo": "NO"
+},
+{
+"ancien": "Sandvikens IF",
+"pays": "SE",
+"nouveau": "Sandvikens IF Fotboll",
+"pays_logo": "SE"
+},
+{
+"ancien": "Grorud IL",
+"pays": "NO",
+"nouveau": "Grorud Idrettslag",
+"pays_logo": "NO"
+},
+{
+"ancien": "USSA Vertou",
+"pays": "FR",
+"nouveau": "Union sportive de la Sainte-Anne de Vertou",
+"pays_logo": "FR"
+},
+{
+"ancien": "S.C. Braga",
+"pays": "PT",
+"nouveau": "Sporting Clube de Braga",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Farense",
+"pays": "PT",
+"nouveau": "Sporting Clube Farense",
+"pays_logo": "PT"
+},
+{
+"ancien": "USJA Carquefou",
+"pays": "FR",
+"nouveau": "US Jeanne d'Arc Carquefou",
+"pays_logo": "FR"
+},
+{
+"ancien": "Servette FC",
+"pays": "CH",
+"nouveau": "Servette FC Genève",
+"pays_logo": "CH"
+},
+{
+"ancien": "FC Ilves",
+"pays": "FI",
+"nouveau": "Tampereen Ilves",
+"pays_logo": "FI"
+},
+{
+"ancien": "Kokkolan Palloveikot",
+"pays": "FI",
+"nouveau": "Kokkolan Pallo-Veikot",
+"pays_logo": "FI"
+},
+{
+"ancien": "FC Rosengård 1917",
+"pays": "SE",
+"nouveau": "FC Rosengård",
+"pays_logo": "SE"
+},
+{
+"ancien": "A.S. Giana Erminio",
+"pays": "IT",
+"nouveau": "Associazione Sportiva Giana Erminio",
+"pays_logo": "IT"
+},
+{
+"ancien": "Modena F.C.",
+"pays": "IT",
+"nouveau": "Modena Football Club 2018",
+"pays_logo": "IT"
+},
+{
+"ancien": "AC ChievoVerona",
+"pays": "IT",
+"nouveau": "Associazione Calcio ChievoVerona",
+"pays_logo": "IT"
+},
+{
+"ancien": "F.C. Vizela",
+"pays": "PT",
+"nouveau": "Futebol Clube de Vizela",
+"pays_logo": "PT"
+},
+{
+"ancien": "Viborg FF",
+"pays": "DK",
+"nouveau": "Viborg Fodsports Forening",
+"pays_logo": "DK"
+},
+{
+"ancien": "A.C. Prato",
+"pays": "IT",
+"nouveau": "Associazione Calcio Prato",
+"pays_logo": "IT"
+},
+{
+"ancien": "C.D. Santa Clara",
+"pays": "PT",
+"nouveau": "Clube Desportivo Santa Clara",
+"pays_logo": "PT"
+},
+{
+"ancien": "Amsterdamsche FC",
+"pays": null,
+"nouveau": "Amsterdamsche Football Club",
+"pays_logo": "NL"
+},
+{
+"ancien": "SC Telstar",
+"pays": null,
+"nouveau": "Telstar",
+"pays_logo": "NL"
+},
+{
+"ancien": "Arameiska-Syrianska Botkyrka IF",
+"pays": "SE",
+"nouveau": "Arameisk-Syrianska Botkyrka IF",
+"pays_logo": "SE"
+},
+{
+"ancien": "Hacettepe S.K.",
+"pays": "TR",
+"nouveau": "Hacettepe SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "SC Rheindorf Altach",
+"pays": "AT",
+"nouveau": "SCR Altach",
+"pays_logo": "AT"
+},
+{
+"ancien": "C.F. Os Belenenses",
+"pays": "PT",
+"nouveau": "Clube de Futebol Os Belenenses",
+"pays_logo": "PT"
+},
+{
+"ancien": "Getafe CF",
+"pays": "ES",
+"nouveau": "Getafe Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "NK Istra",
+"pays": "HR",
+"nouveau": "NK Istra Pula",
+"pays_logo": "HR"
+},
+{
+"ancien": "K.V. Turnhout",
+"pays": "BE",
+"nouveau": "KV Turnhout",
+"pays_logo": "BE"
+},
+{
+"ancien": "Nõmme Kalju FC",
+"pays": "EE",
+"nouveau": "JK Nõmme Kalju",
+"pays_logo": "EE"
+},
+{
+"ancien": "U.D. Leiria",
+"pays": "PT",
+"nouveau": "União Desportiva de Leiria",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC U Craiova 1948",
+"pays": "RO",
+"nouveau": "FCU Craiova",
+"pays_logo": "RO"
+},
+{
+"ancien": "CSC 1599 Șelimbăr",
+"pays": "RO",
+"nouveau": "1599 Șelimbăr",
+"pays_logo": "RO"
+},
+{
+"ancien": "CS Sănătatea Servicii Publice Cluj",
+"pays": "RO",
+"nouveau": "Sănătatea Cluj",
+"pays_logo": "RO"
+},
+{
+"ancien": "CS Universitatea Craiova",
+"pays": "RO",
+"nouveau": "Universitatea Craiova",
+"pays_logo": "RO"
+},
+{
+"ancien": "ASC Corona 2010 Brașov",
+"pays": "RO",
+"nouveau": "ASC Corona Brașov",
+"pays_logo": "RO"
+},
+{
+"ancien": "C.D. Mafra",
+"pays": "PT",
+"nouveau": "Clube Desportivo de Mafra",
+"pays_logo": "PT"
+},
+{
+"ancien": "Le Mans F.C.",
+"pays": "FR",
+"nouveau": "Le Mans Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "FCA Calvi",
+"pays": "FR",
+"nouveau": "FCS Calvi",
+"pays_logo": "FR"
+},
+{
+"ancien": "Recreativo de Huelva",
+"pays": "ES",
+"nouveau": "Real Club Recreativo de Huelva",
+"pays_logo": "ES"
+},
+{
+"ancien": "Sporting de Gijón B",
+"pays": "ES",
+"nouveau": "Real Sporting de Gijón \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "Recreativo de Huelva B",
+"pays": "ES",
+"nouveau": "Real Club Recreativo de Huelva \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "C.F. União",
+"pays": "PT",
+"nouveau": "Clube de Futebol União",
+"pays_logo": "PT"
+},
+{
+"ancien": "C.D. Trofense",
+"pays": "PT",
+"nouveau": "Clube Desportivo Trofense",
+"pays_logo": "PT"
+},
+{
+"ancien": "Tatabányai SC",
+"pays": "HU",
+"nouveau": "FC Tatabánya",
+"pays_logo": "HU"
+},
+{
+"ancien": "Mezőkövesd-Zsóry SE",
+"pays": "HU",
+"nouveau": "Mezőkövesdi SE",
+"pays_logo": "HU"
+},
+{
+"ancien": "FC Graffin Vlašim",
+"pays": "CZ",
+"nouveau": "FC Sellier & Bellot Vlašim",
+"pays_logo": "CZ"
+},
+{
+"ancien": "U.S. Pergolettese 1932",
+"pays": "IT",
+"nouveau": "Unione Sportiva Pergolettese 1932",
+"pays_logo": "IT"
+},
+{
+"ancien": "US Alessandria Calcio 1912",
+"pays": "IT",
+"nouveau": "Forza e Coraggio Alessandria",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.C. Carpi",
+"pays": "IT",
+"nouveau": "AC Carpi SSD",
+"pays_logo": "IT"
+},
+{
+"ancien": "Venezia F.C.",
+"pays": "IT",
+"nouveau": "Venezia FC",
+"pays_logo": "IT"
+},
+{
+"ancien": "Sporting Toulon Var",
+"pays": "FR",
+"nouveau": "SC Toulon",
+"pays_logo": "FR"
+},
+{
+"ancien": "U.S. Poggibonsi",
+"pays": "IT",
+"nouveau": "Unione Sportiva Dilettantistica Poggibonsi",
+"pays_logo": "IT"
+},
+{
+"ancien": "FC Petrocub Hîncești",
+"pays": "MD",
+"nouveau": "FC Petrocub",
+"pays_logo": "MD"
+},
+{
+"ancien": "A.C.R. Messina",
+"pays": "IT",
+"nouveau": "ACR Messina",
+"pays_logo": "IT"
+},
+{
+"ancien": "FC Wil 1900",
+"pays": "CH",
+"nouveau": "FC Wil",
+"pays_logo": "CH"
+},
+{
+"ancien": "Unione Sportiva Catanzaro",
+"pays": "IT",
+"nouveau": "US Catanzaro 1929",
+"pays_logo": "IT"
+},
+{
+"ancien": "C.D. Feirense",
+"pays": "PT",
+"nouveau": "Clube Desportivo Feirense",
+"pays_logo": "PT"
+},
+{
+"ancien": "F.C. Crotone",
+"pays": "IT",
+"nouveau": "FC Crotone",
+"pays_logo": "IT"
+},
+{
+"ancien": "Sainte-Geneviève Sports",
+"pays": "FR",
+"nouveau": "Sainte-Geneviève Football Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "Menemenspor",
+"pays": "TR",
+"nouveau": "Menemen FK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Lusitânia F.C.",
+"pays": "PT",
+"nouveau": "Lusitânia Futebol Clube Lourosa",
+"pays_logo": "PT"
+},
+{
+"ancien": "Real Valladolid B",
+"pays": "ES",
+"nouveau": "Real Valladolid Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "A.C. Cuneo 1905 Olmo",
+"pays": "IT",
+"nouveau": "AC Cuneo 1905 Olmo",
+"pays_logo": "IT"
+},
+{
+"ancien": "U.S. Città di Pontedera S.S.D.",
+"pays": "IT",
+"nouveau": "Unione Sportiva Pontedera 1912",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.S.D. Sicula Leonzio",
+"pays": "IT",
+"nouveau": "Sicula Leonzio",
+"pays_logo": "IT"
+},
+{
+"ancien": "U.C. AlbinoLeffe",
+"pays": "IT",
+"nouveau": "Unione Calcio AlbinoLeffe",
+"pays_logo": "IT"
+},
+{
+"ancien": "Leixões S.C.",
+"pays": "PT",
+"nouveau": "Leixões Sport Club",
+"pays_logo": "PT"
+},
+{
+"ancien": "G.D. Estoril Praia",
+"pays": "PT",
+"nouveau": "Grupo Desportivo Estoril Praia",
+"pays_logo": "PT"
+},
+{
+"ancien": "HŠK Zrinjski Mostar",
+"pays": "BA",
+"nouveau": "HŠK Zrinjski",
+"pays_logo": "BA"
+},
+{
+"ancien": "Neuchâtel Xamax FCS",
+"pays": "CH",
+"nouveau": "Neuchâtel Xamax",
+"pays_logo": "CH"
+},
+{
+"ancien": "Gil Vicente F.C.",
+"pays": "PT",
+"nouveau": "Gil Vicente Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "CSM Ceahlăul Piatra Neamț",
+"pays": "RO",
+"nouveau": "Ceahlăul Piatra Neamț",
+"pays_logo": "RO"
+},
+{
+"ancien": "LKS Nieciecza",
+"pays": "PL",
+"nouveau": "Bruk-Bet Termalica Nieciecza KS",
+"pays_logo": "PL"
+},
+{
+"ancien": "Sarıyer G.K.",
+"pays": "TR",
+"nouveau": "Sarıyer SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "UD Ibiza",
+"pays": "ES",
+"nouveau": "Unión Deportiva Ibiza-Eivissa",
+"pays_logo": "ES"
+},
+{
+"ancien": "Louletano D.C.",
+"pays": "PT",
+"nouveau": "Louletano Desportos Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "AD Os Limianos",
+"pays": "PT",
+"nouveau": "Associação Desportiva Limianos",
+"pays_logo": "PT"
+},
+{
+"ancien": "Rodez AF",
+"pays": "FR",
+"nouveau": "Rodez Aveyron Football",
+"pays_logo": "FR"
+},
+{
+"ancien": "Van Büyükşehir Belediyespor",
+"pays": "TR",
+"nouveau": "Vanspor FK",
+"pays_logo": "TR"
+},
+{
+"ancien": "N.K. Zagreb",
+"pays": "HR",
+"nouveau": "NK Zagreb",
+"pays_logo": "HR"
+},
+{
+"ancien": "Real Sociedad B",
+"pays": "ES",
+"nouveau": "Real Sociedad de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "RC Celta Fortuna",
+"pays": "ES",
+"nouveau": "Real Club Celta de Vigo \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "FK Žalgiris",
+"pays": "LT",
+"nouveau": "FK Žalgiris Vilnius",
+"pays_logo": "LT"
+},
+{
+"ancien": "Valur",
+"pays": "IS",
+"nouveau": "Knattspyrnufélagið Valur",
+"pays_logo": "IS"
+},
+{
+"ancien": "KR Reykjavík",
+"pays": "IS",
+"nouveau": "Knattspyrnufélag Reykjavíkur",
+"pays_logo": "IS"
+},
+{
+"ancien": "RC Celta de Vigo",
+"pays": "ES",
+"nouveau": "Real Club Celta de Vigo",
+"pays_logo": "ES"
+},
+{
+"ancien": "Eidsvold TF",
+"pays": "NO",
+"nouveau": "Eidsvold Turn",
+"pays_logo": "NO"
+},
+{
+"ancien": "Vitória F.C.",
+"pays": "PT",
+"nouveau": "Vitória Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Braga B",
+"pays": "PT",
+"nouveau": "Sporting Clube de Braga B",
+"pays_logo": "PT"
+},
+{
+"ancien": "CD Leganés",
+"pays": "ES",
+"nouveau": "Club Deportivo Leganés",
+"pays_logo": "ES"
+},
+{
+"ancien": "US Raon-l'Étape",
+"pays": "FR",
+"nouveau": "Union sportive raonnaise",
+"pays_logo": "FR"
+},
+{
+"ancien": "AD Oliveirense",
+"pays": "PT",
+"nouveau": "Associação Desportiva Oliveirense",
+"pays_logo": "PT"
+},
+{
+"ancien": "G.D. Ribeirão",
+"pays": "PT",
+"nouveau": "Grupo Desportivo de Ribeirão",
+"pays_logo": "PT"
+},
+{
+"ancien": "Varzim S.C.",
+"pays": "PT",
+"nouveau": "Varzim Sport Club",
+"pays_logo": "PT"
+},
+{
+"ancien": "SV Eintracht Trier 05",
+"pays": "DE",
+"nouveau": "Eintracht Trier",
+"pays_logo": "DE"
+},
+{
+"ancien": "CS Concordia Chiajna",
+"pays": "RO",
+"nouveau": "Concordia Chiajna",
+"pays_logo": "RO"
+},
+{
+"ancien": "F.C. Pampilhosa",
+"pays": "PT",
+"nouveau": "Futebol Clube da Pampilhosa",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Beira-Mar",
+"pays": "PT",
+"nouveau": "Sport Clube Beira-Mar",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.E.F. Torres 1903",
+"pays": "IT",
+"nouveau": "Torres",
+"pays_logo": "IT"
+},
+{
+"ancien": "Juventus F.C. Next Gen",
+"pays": "IT",
+"nouveau": "Juventus Next Gen",
+"pays_logo": "IT"
+},
+{
+"ancien": "G.D. Chaves",
+"pays": "PT",
+"nouveau": "Grupo Desportivo de Chaves",
+"pays_logo": "PT"
+},
+{
+"ancien": "F.C. Verbroedering Dender Eendracht Hekelgem",
+"pays": "BE",
+"nouveau": "FCV Dender EH",
+"pays_logo": "BE"
+},
+{
+"ancien": "S.S. Arezzo",
+"pays": "IT",
+"nouveau": "SS Arezzo",
+"pays_logo": "IT"
+},
+{
+"ancien": "FC Iskra-Stal",
+"pays": "MD",
+"nouveau": "FC Iskra-Stali Rîbnița",
+"pays_logo": "MD"
+},
+{
+"ancien": "Atlético Madrid B",
+"pays": "ES",
+"nouveau": "Club Atlético de Madrid \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "Padroense F.C.",
+"pays": "PT",
+"nouveau": "Padroense Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "A.D. Lousada",
+"pays": "PT",
+"nouveau": "Associação Desportiva de Lousada",
+"pays_logo": "PT"
+},
+{
+"ancien": "C.S. Marítimo",
+"pays": "PT",
+"nouveau": "Club Sport Marítimo",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Freamunde",
+"pays": "PT",
+"nouveau": "Sport Clube de Freamunde",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC Shevardeni-1906 Tbilisi",
+"pays": "SU",
+"nouveau": "FC Shevardeni-1906 Tbilisi",
+"pays_logo": "GE"
+},
+{
+"ancien": "A.C. Renate",
+"pays": "IT",
+"nouveau": "Associazione Calcio Renate",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.C. Lumezzane",
+"pays": "IT",
+"nouveau": "Associazione Calcio Lumezzane",
+"pays_logo": "IT"
+},
+{
+"ancien": "Étoile Fréjus Saint-Raphaël",
+"pays": "FR",
+"nouveau": "ÉFC Fréjus Saint-Raphaël",
+"pays_logo": "FR"
+},
+{
+"ancien": "Associazione Sportiva Cittadella",
+"pays": "IT",
+"nouveau": "AS Cittadella",
+"pays_logo": "IT"
+},
+{
+"ancien": "Cádiz CF B",
+"pays": "ES",
+"nouveau": "Cádiz Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "Novara Calcio",
+"pays": "IT",
+"nouveau": "Novara FC",
+"pays_logo": "IT"
+},
+{
+"ancien": "Brattvåg IL",
+"pays": "NO",
+"nouveau": "Brattvåg Idrettslag",
+"pays_logo": "NO"
+},
+{
+"ancien": "Levante UD",
+"pays": "ES",
+"nouveau": "Levante Unión Deportiva",
+"pays_logo": "ES"
+},
+{
+"ancien": "AD Parla",
+"pays": "ES",
+"nouveau": "Agrupación Deportiva Parla",
+"pays_logo": "ES"
+},
+{
+"ancien": "Bærum SK",
+"pays": "NO",
+"nouveau": "Bærum Sportsklubb",
+"pays_logo": "NO"
+},
+{
+"ancien": "Vannes OC",
+"pays": "FR",
+"nouveau": "Vannes Olympique Club",
+"pays_logo": "FR"
+},
+{
+"ancien": "FCSR Haguenau",
+"pays": "FR",
+"nouveau": "Football Club Sports Réunis Haguenau",
+"pays_logo": "FR"
+},
+{
+"ancien": "A.C. Reggiana 1919",
+"pays": "IT",
+"nouveau": "AC Reggiana 1919",
+"pays_logo": "IT"
+},
+{
+"ancien": "CSM Unirea Alba Iulia",
+"pays": "RO",
+"nouveau": "Unirea Alba Iulia",
+"pays_logo": "RO"
+},
+{
+"ancien": "CSM Politehnica Iași",
+"pays": "RO",
+"nouveau": "Politehnica Iași",
+"pays_logo": "RO"
+},
+{
+"ancien": "UE Figueres",
+"pays": "ES",
+"nouveau": "Unió Esportiva Figueres",
+"pays_logo": "ES"
+},
+{
+"ancien": "UE Olot",
+"pays": "ES",
+"nouveau": "Unió Esportiva Olot",
+"pays_logo": "ES"
+},
+{
+"ancien": "Kristiansund BK",
+"pays": "NO",
+"nouveau": "Kristiansund Ballklubb",
+"pays_logo": "NO"
+},
+{
+"ancien": "A.S.D. Nocerina 1910",
+"pays": "IT",
+"nouveau": "Nocerina 1910",
+"pays_logo": "IT"
+},
+{
+"ancien": "Milano City F.C.",
+"pays": "IT",
+"nouveau": "Milano City FC",
+"pays_logo": "IT"
+},
+{
+"ancien": "S.C. Ravenna Sport",
+"pays": "IT",
+"nouveau": "Ravenna Football Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "AD Almudévar",
+"pays": "ES",
+"nouveau": "Agrupación Deportiva Almudévar",
+"pays_logo": "ES"
+},
+{
+"ancien": "Amora F.C.",
+"pays": "PT",
+"nouveau": "Amora Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Olhanense",
+"pays": "PT",
+"nouveau": "Sporting Clube Olhanense",
+"pays_logo": "PT"
+},
+{
+"ancien": "U.D. Oliveirense",
+"pays": "PT",
+"nouveau": "União Desportiva Oliveirense",
+"pays_logo": "PT"
+},
+{
+"ancien": "Deportivo Fabril",
+"pays": "ES",
+"nouveau": "Real Club Deportivo de La Coruña \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "Atlético Levante UD",
+"pays": "ES",
+"nouveau": "Levante Unión Deportiva \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "F.C. Trapani 1905",
+"pays": "IT",
+"nouveau": "Football Club Trapani 1905",
+"pays_logo": "IT"
+},
+{
+"ancien": "Budafoki MTE",
+"pays": "HU",
+"nouveau": "Budafoki LC",
+"pays_logo": "HU"
+},
+{
+"ancien": "Kispest-Honvéd FC II",
+"pays": "HU",
+"nouveau": "Budapest Honvéd FC II",
+"pays_logo": "HU"
+},
+{
+"ancien": "IL Stjørdals-Blink",
+"pays": "NO",
+"nouveau": "Idrettslaget Stjørdals-Blink",
+"pays_logo": "NO"
+},
+{
+"ancien": "LR Vicenza",
+"pays": "IT",
+"nouveau": "L.R. Vicenza",
+"pays_logo": "IT"
+},
+{
+"ancien": "Víkingur Gøta",
+"pays": "FO",
+"nouveau": "Víkingur 2008",
+"pays_logo": "FO"
+},
+{
+"ancien": "R.F.C. de Liège",
+"pays": "BE",
+"nouveau": "Royal Football Club de Liège",
+"pays_logo": "BE"
+},
+{
+"ancien": "Zagłębie Lubin II",
+"pays": "PL",
+"nouveau": "Zagłębie II Lubin",
+"pays_logo": "PL"
+},
+{
+"ancien": "UD Almería B",
+"pays": "ES",
+"nouveau": "Unión Deportiva Almería \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "CE Constància",
+"pays": "ES",
+"nouveau": "Club Deportivo Constancia",
+"pays_logo": "ES"
+},
+{
+"ancien": "ND Gorica",
+"pays": "SI",
+"nouveau": "Nogometno društvo Gorica",
+"pays_logo": "SI"
+},
+{
+"ancien": "Olympique Saint-Quentin",
+"pays": "FR",
+"nouveau": "Olympique saint-quentinois",
+"pays_logo": "FR"
+},
+{
+"ancien": "NK Čelik Zenica",
+"pays": "BA",
+"nouveau": "NK Čelik",
+"pays_logo": "BA"
+},
+{
+"ancien": "Polonia Warsaw",
+"pays": "PL",
+"nouveau": "Polonia Warszawa",
+"pays_logo": "PL"
+},
+{
+"ancien": "F.C. Blau-Weiß Linz",
+"pays": "AT",
+"nouveau": "FC Blau-Weiß Linz",
+"pays_logo": "AT"
+},
+{
+"ancien": "Bermeo FT",
+"pays": "ES",
+"nouveau": "Club Bermeo",
+"pays_logo": "ES"
+},
+{
+"ancien": "UD Marbella",
+"pays": "ES",
+"nouveau": "Unión Deportiva Marbella",
+"pays_logo": "ES"
+},
+{
+"ancien": "MFK Skalica",
+"pays": "SK",
+"nouveau": "Mestský futbalový klub Skalica",
+"pays_logo": "SK"
+},
+{
+"ancien": "EC Granollers",
+"pays": "ES",
+"nouveau": "Esport Club Granollers",
+"pays_logo": "ES"
+},
+{
+"ancien": "Tromsdalen UIL",
+"pays": "NO",
+"nouveau": "Tromsdalen Fotball",
+"pays_logo": "NO"
+},
+{
+"ancien": "C.F. Trival Valderas.",
+"pays": "ES",
+"nouveau": "Club de Fútbol Trival Valderas Alcorcón",
+"pays_logo": "ES"
+},
+{
+"ancien": "AD Alcorcón",
+"pays": "ES",
+"nouveau": "Agrupación Deportiva Alcorcón SAD",
+"pays_logo": "ES"
+},
+{
+"ancien": "Zarautz KE",
+"pays": "ES",
+"nouveau": "Club Deportivo Zarautz",
+"pays_logo": "ES"
+},
+{
+"ancien": "C.D. Cova da Piedade",
+"pays": "PT",
+"nouveau": "Clube Desportivo da Cova da Piedade",
+"pays_logo": "PT"
+},
+{
+"ancien": "Bayern Munich Junior Team",
+"pays": "DE",
+"nouveau": "Bayern München Juniorteam",
+"pays_logo": "DE"
+},
+{
+"ancien": "R.O.C. de Charleroi-Marchienne",
+"pays": "BE",
+"nouveau": "Olympic Charleroi",
+"pays_logo": "BE"
+},
+{
+"ancien": "CD Vitoria",
+"pays": "ES",
+"nouveau": "Club Deportivo Vitoria",
+"pays_logo": "ES"
+},
+{
+"ancien": "C.D. Tenerife",
+"pays": "ES",
+"nouveau": "Club Deportivo Tenerife",
+"pays_logo": "ES"
+},
+{
+"ancien": "UE Tàrrega",
+"pays": "ES",
+"nouveau": "Unió Esportiva Tàrrega",
+"pays_logo": "ES"
+},
+{
+"ancien": "UDC Chantrea",
+"pays": "ES",
+"nouveau": "Unión Deportiva Cultural Chantrea",
+"pays_logo": "ES"
+},
+{
+"ancien": "Dolcan Ząbki",
+"pays": "PL",
+"nouveau": "Ząbkovia Ząbki",
+"pays_logo": "PL"
+},
+{
+"ancien": "S.C. Covilhã",
+"pays": "PT",
+"nouveau": "Sporting Clube da Covilhã",
+"pays_logo": "PT"
+},
+{
+"ancien": "Leça F.C.",
+"pays": "PT",
+"nouveau": "Leça Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Salgueiros",
+"pays": "PT",
+"nouveau": "Sport Comércio e Salgueiros",
+"pays_logo": "PT"
+},
+{
+"ancien": "CD Tenerife B",
+"pays": "ES",
+"nouveau": "Club Deportivo Tenerife \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "FK Kvik",
+"pays": "NO",
+"nouveau": "Fotballklubben Kvik",
+"pays_logo": "NO"
+},
+{
+"ancien": "Strindheim IL",
+"pays": "NO",
+"nouveau": "Strindheim Fotball",
+"pays_logo": "NO"
+},
+{
+"ancien": "Forlì F.C.",
+"pays": "IT",
+"nouveau": "FC Forlì",
+"pays_logo": "IT"
+},
+{
+"ancien": "UD Talavera",
+"pays": "ES",
+"nouveau": "Unión Deportiva Talavera",
+"pays_logo": "ES"
+},
+{
+"ancien": "AE Prat",
+"pays": "ES",
+"nouveau": "Associació Esportiva Prat",
+"pays_logo": "ES"
+},
+{
+"ancien": "UDA Gramenet",
+"pays": "ES",
+"nouveau": "Unión Deportiva Atlético Gramenet",
+"pays_logo": "ES"
+},
+{
+"ancien": "FC Vilafranca",
+"pays": "ES",
+"nouveau": "Futbol Club Vilafranca",
+"pays_logo": "ES"
+},
+{
+"ancien": "Getafe CF B",
+"pays": "ES",
+"nouveau": "Getafe Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "FK Vigør",
+"pays": "NO",
+"nouveau": "Fotballklubben Vigør",
+"pays_logo": "NO"
+},
+{
+"ancien": "NK Dob",
+"pays": "SI",
+"nouveau": "Nogometni klub Dob",
+"pays_logo": "SI"
+},
+{
+"ancien": "SCD Durango",
+"pays": "ES",
+"nouveau": "Sociedad Cultural Deportiva Durango",
+"pays_logo": "ES"
+},
+{
+"ancien": "ŠD NŠ Mura 05",
+"pays": "SI",
+"nouveau": "NŠ Mura",
+"pays_logo": "SI"
+},
+{
+"ancien": "IJsselmeervogels",
+"pays": null,
+"nouveau": "V.V. IJsselmeervogels",
+"pays_logo": "NL"
+},
+{
+"ancien": "Lech Poznań II",
+"pays": "PL",
+"nouveau": "Lech II Poznań",
+"pays_logo": "PL"
+},
+{
+"ancien": "FC Prishtina",
+"pays": "XK",
+"nouveau": "KF Prishtina",
+"pays_logo": "XK"
+},
+{
+"ancien": "Sertanense F.C.",
+"pays": "PT",
+"nouveau": "Sertanense Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "U.S.D. 1913 Seregno Calcio",
+"pays": "IT",
+"nouveau": "Seregno FBC",
+"pays_logo": "IT"
+},
+{
+"ancien": "F.C. Arouca",
+"pays": "PT",
+"nouveau": "Futebol Clube de Arouca",
+"pays_logo": "PT"
+},
+{
+"ancien": "FC VSS Košice",
+"pays": "SK",
+"nouveau": "MFK Košice",
+"pays_logo": "SK"
+},
+{
+"ancien": "UD Logroñés",
+"pays": "ES",
+"nouveau": "Unión Deportiva Logroñés",
+"pays_logo": "ES"
+},
+{
+"ancien": "UE Sant Andreu",
+"pays": "ES",
+"nouveau": "Unió Esportiva Sant Andreu",
+"pays_logo": "ES"
+},
+{
+"ancien": "K. Patro Eisden Maasmechelen",
+"pays": "BE",
+"nouveau": "Patro Eisden Maasmechelen",
+"pays_logo": "BE"
+},
+{
+"ancien": "Treviso F.B.C. 1993",
+"pays": "IT",
+"nouveau": "Treviso Foot Ball Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "Gyirmót FC Győr",
+"pays": "HU",
+"nouveau": "Gyirmót FC",
+"pays_logo": "HU"
+},
+{
+"ancien": "A.S.D. Casertana Calcio",
+"pays": "IT",
+"nouveau": "Casertana Football Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "G.D. Peniche",
+"pays": "PT",
+"nouveau": "Grupo Desportivo Peniche",
+"pays_logo": "PT"
+},
+{
+"ancien": "F.C. Penafiel",
+"pays": "PT",
+"nouveau": "Futebol Clube Penafiel",
+"pays_logo": "PT"
+},
+{
+"ancien": "Santa Maria F.C.",
+"pays": "PT",
+"nouveau": "Santa Maria Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "Lusitano FCV",
+"pays": "PT",
+"nouveau": "Lusitano Futebol Clube de Vildemoinhos",
+"pays_logo": "PT"
+},
+{
+"ancien": "Atlético S.C.",
+"pays": "PT",
+"nouveau": "Atlético Sport Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C.U. Torreense",
+"pays": "PT",
+"nouveau": "Sport Clube União Torreense",
+"pays_logo": "PT"
+},
+{
+"ancien": "FK Apolonia",
+"pays": "AL",
+"nouveau": "KF Apolonia",
+"pays_logo": "AL"
+},
+{
+"ancien": "Njarðvík FC",
+"pays": "IS",
+"nouveau": "Knattspyrnudeild Njarðvíkur",
+"pays_logo": "IS"
+},
+{
+"ancien": "Kapaz PFC",
+"pays": "AZ",
+"nouveau": "Kəpəz PFK",
+"pays_logo": "AZ"
+},
+{
+"ancien": "SSV Ulm 1846 Fußball",
+"pays": "DE",
+"nouveau": "SSV Ulm 1846",
+"pays_logo": "DE"
+},
+{
+"ancien": "Feyenoord Academy",
+"pays": null,
+"nouveau": "Feyenoord Academy in Nederland",
+"pays_logo": "NL"
+},
+{
+"ancien": "Hércules CF",
+"pays": "ES",
+"nouveau": "Hércules Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "Arroyo CP",
+"pays": "ES",
+"nouveau": "Arroyo Club Polideportivo",
+"pays_logo": "ES"
+},
+{
+"ancien": "PD Santa Eulalia",
+"pays": "ES",
+"nouveau": "Peña Deportiva Santa Eulalia",
+"pays_logo": "ES"
+},
+{
+"ancien": "Gimnástica Arandina CF",
+"pays": "ES",
+"nouveau": "Arandina Club de Fútbol",
+"pays_logo": "ES"
+},
+{
+"ancien": "Hércules CF B",
+"pays": "ES",
+"nouveau": "Hércules Club de Fútbol \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "CE Campos",
+"pays": "ES",
+"nouveau": "Club Esportiu Campos",
+"pays_logo": "ES"
+},
+{
+"ancien": "FC Krasava",
+"pays": "CY",
+"nouveau": "FC Krasava",
+"pays_logo": "RU"
+},
+{
+"ancien": "K.F.C. Dessel Sport",
+"pays": "BE",
+"nouveau": "KFC Dessel Sport",
+"pays_logo": "BE"
+},
+{
+"ancien": "Cesena FC",
+"pays": "IT",
+"nouveau": "Cesena Football Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "Vendée Poiré sur Vie Football",
+"pays": "FR",
+"nouveau": "Vendée Poiré Football",
+"pays_logo": "FR"
+},
+{
+"ancien": "MFK Frýdek-Místek",
+"pays": "CZ",
+"nouveau": "FK Frýdek-Místek",
+"pays_logo": "CZ"
+},
+{
+"ancien": "F.C. Alverca",
+"pays": "PT",
+"nouveau": "Futebol Clube de Alverca",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Espinho",
+"pays": "PT",
+"nouveau": "Sporting Clube de Espinho",
+"pays_logo": "PT"
+},
+{
+"ancien": "U.S. Vibonese Calcio",
+"pays": "IT",
+"nouveau": "US Vibonese Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "Caldas S.C.",
+"pays": "PT",
+"nouveau": "Caldas Sport Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "Gap FC",
+"pays": "FR",
+"nouveau": "Gap Foot 05",
+"pays_logo": "FR"
+},
+{
+"ancien": "ASF Andrézieux",
+"pays": "FR",
+"nouveau": "Andrézieux-Bouthéon FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "Bourges Foot 18",
+"pays": "FR",
+"nouveau": "Bourges FC",
+"pays_logo": "FR"
+},
+{
+"ancien": "FC Bastia-Borgo",
+"pays": "FR",
+"nouveau": "Football Club Borgo",
+"pays_logo": "FR"
+},
+{
+"ancien": "IC Croix",
+"pays": "FR",
+"nouveau": "Iris Club de Croix",
+"pays_logo": "FR"
+},
+{
+"ancien": "Turan Tovuz PFK",
+"pays": "AZ",
+"nouveau": "Turan Tovuz FK",
+"pays_logo": "AZ"
+},
+{
+"ancien": "NK Zvijezda Gradačac",
+"pays": "BA",
+"nouveau": "NK Zvijezda",
+"pays_logo": "BA"
+},
+{
+"ancien": "Dardanel Spor A.Ş.",
+"pays": "TR",
+"nouveau": "Çanakkale Dardanel SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "Zira FK",
+"pays": "AZ",
+"nouveau": "Zirə FK",
+"pays_logo": "AZ"
+},
+{
+"ancien": "AD Fafe",
+"pays": "PT",
+"nouveau": "Associação Desportiva de Fafe",
+"pays_logo": "PT"
+},
+{
+"ancien": "S.C. Praiense",
+"pays": "PT",
+"nouveau": "Sport Clube Praiense",
+"pays_logo": "PT"
+},
+{
+"ancien": "CD Getxo",
+"pays": "ES",
+"nouveau": "Club Deportivo Getxo",
+"pays_logo": "ES"
+},
+{
+"ancien": "Aqvital FC Csakvar",
+"pays": "HU",
+"nouveau": "Csákvári TK",
+"pays_logo": "HU"
+},
+{
+"ancien": "KS Bylis Ballsh",
+"pays": "AL",
+"nouveau": "KF Bylis",
+"pays_logo": "AL"
+},
+{
+"ancien": "C.D. Nacional",
+"pays": "PT",
+"nouveau": "Clube Desportivo Nacional",
+"pays_logo": "PT"
+},
+{
+"ancien": "Hutnik Nowa Huta",
+"pays": "PL",
+"nouveau": "Hutnik Kraków",
+"pays_logo": "PL"
+},
+{
+"ancien": "FC Progrès Niederkorn",
+"pays": "LU",
+"nouveau": "Football Club Progrès Niedercorn",
+"pays_logo": "LU"
+},
+{
+"ancien": "GSI Pontivy",
+"pays": "FR",
+"nouveau": "Garde Saint-Ivy Pontivy",
+"pays_logo": "FR"
+},
+{
+"ancien": "Juventus F.C. Youth Sector",
+"pays": "IT",
+"nouveau": "Juventus Football Club Primavera",
+"pays_logo": "IT"
+},
+{
+"ancien": "SV Türkgücü-Ataspor München",
+"pays": "DE",
+"nouveau": "Türkgücü München",
+"pays_logo": "DE"
+},
+{
+"ancien": "Zagatala PFK",
+"pays": "AZ",
+"nouveau": "Zaqatala PFK",
+"pays_logo": "AZ"
+},
+{
+"ancien": "Ankara Keçiörengücü S.K.",
+"pays": "TR",
+"nouveau": "Ankara Keçiörengücü SK",
+"pays_logo": "TR"
+},
+{
+"ancien": "HFK Třebíč",
+"pays": "CZ",
+"nouveau": "Horácký fotbalový klub Třebíč",
+"pays_logo": "CZ"
+},
+{
+"ancien": "FK Interas-AE",
+"pays": "LT",
+"nouveau": "FK Interas Visaginas",
+"pays_logo": "LT"
+},
+{
+"ancien": "Celano F.C. Marsica",
+"pays": "IT",
+"nouveau": "Celano Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "C.F. Estrela da Amadora",
+"pays": "PT",
+"nouveau": "Clube de Futebol Estrela da Amadora",
+"pays_logo": "PT"
+},
+{
+"ancien": "ND Ilirija Ljubljana",
+"pays": "SI",
+"nouveau": "Nogometno društvo Ilirija",
+"pays_logo": "SI"
+},
+{
+"ancien": "SU Sintrense",
+"pays": "PT",
+"nouveau": "Sport União Sintrense",
+"pays_logo": "PT"
+},
+{
+"ancien": "SU Agen Football",
+"pays": "FR",
+"nouveau": "Sporting Union Agen football",
+"pays_logo": "FR"
+},
+{
+"ancien": "FC Cartagena",
+"pays": "ES",
+"nouveau": "Fútbol Club Cartagena",
+"pays_logo": "ES"
+},
+{
+"ancien": "C.D. Fátima",
+"pays": "PT",
+"nouveau": "Centro Desportivo de Fátima",
+"pays_logo": "PT"
+},
+{
+"ancien": "FK Sutjeska Nikšić",
+"pays": "ME",
+"nouveau": "FK Sutjeska",
+"pays_logo": "ME"
+},
+{
+"ancien": "S.S. Teramo Calcio",
+"pays": "IT",
+"nouveau": "Teramo Calcio 1913",
+"pays_logo": "IT"
+},
+{
+"ancien": "CDR Quarteirense",
+"pays": "PT",
+"nouveau": "Clube Desportivo e Recreativo Quarteirense",
+"pays_logo": "PT"
+},
+{
+"ancien": "U.S. Fermana",
+"pays": "IT",
+"nouveau": "Fermana Football Club",
+"pays_logo": "IT"
+},
+{
+"ancien": "SD Logroñés",
+"pays": "ES",
+"nouveau": "Sociedad Deportiva Logroñés",
+"pays_logo": "ES"
+},
+{
+"ancien": "Quick Boys",
+"pays": null,
+"nouveau": "K.v.v. Quick Boys",
+"pays_logo": "NL"
+},
+{
+"ancien": "SC Eendracht Aalst",
+"pays": "BE",
+"nouveau": "SC Eendracht Alost",
+"pays_logo": "BE"
+},
+{
+"ancien": "Odivelas F.C.",
+"pays": "PT",
+"nouveau": "Odivelas Futebol Clube",
+"pays_logo": "PT"
+},
+{
+"ancien": "KS Gramozi Ersekë",
+"pays": "AL",
+"nouveau": "KF Gramozi",
+"pays_logo": "AL"
+},
+{
+"ancien": "Ravan Baku FC",
+"pays": "AZ",
+"nouveau": "Rəvan FK",
+"pays_logo": "AZ"
+},
+{
+"ancien": "JS Saint-Pierroise",
+"pays": "FR",
+"nouveau": "Jeunesse sportive saint-pierroise",
+"pays_logo": "FR"
+},
+{
+"ancien": "A.C. Este",
+"pays": "IT",
+"nouveau": "Associazione Calcio Este",
+"pays_logo": "IT"
+},
+{
+"ancien": "EI San Martín",
+"pays": "ES",
+"nouveau": "Escuela de Iniciación San Martín del Rey Aurelio",
+"pays_logo": "ES"
+},
+{
+"ancien": "A.S.D. Sanremese",
+"pays": "IT",
+"nouveau": "Sanremese Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "K.M.S.K. Deinze",
+"pays": "BE",
+"nouveau": "KMSK Deinze",
+"pays_logo": "BE"
+},
+{
+"ancien": "KF Istogu",
+"pays": "XK",
+"nouveau": "Klubi Futbollistik Istogu",
+"pays_logo": "XK"
+},
+{
+"ancien": "AF Bobigny",
+"pays": "FR",
+"nouveau": "Football Club 93 Bobigny-Bagnolet-Gagny",
+"pays_logo": "FR"
+},
+{
+"ancien": "Alibeyköy SK",
+"pays": "TR",
+"nouveau": "Alibeyköyspor",
+"pays_logo": "TR"
+},
+{
+"ancien": "F.C. Felgueiras 1932",
+"pays": "PT",
+"nouveau": "Futebol Clube de Felgueiras 1932",
+"pays_logo": "PT"
+},
+{
+"ancien": "NK Varaždin ŠN",
+"pays": "HR",
+"nouveau": "NK Varaždin Varaždin",
+"pays_logo": "HR"
+},
+{
+"ancien": "AD Ceuta FC",
+"pays": "ES",
+"nouveau": "Club Atlético de Ceuta",
+"pays_logo": "ES"
+},
+{
+"ancien": "G.D.U. Ericeirense",
+"pays": "PT",
+"nouveau": "Grupo Desportivo União Ericeirense",
+"pays_logo": "PT"
+},
+{
+"ancien": "F.C. Tirsense",
+"pays": "PT",
+"nouveau": "Futebol Clube Tirsense",
+"pays_logo": "PT"
+},
+{
+"ancien": "FCM Aubervilliers",
+"pays": "FR",
+"nouveau": "Football Club municipal d'Aubervilliers",
+"pays_logo": "FR"
+},
+{
+"ancien": "CS Avion",
+"pays": "FR",
+"nouveau": "Club Sportif Avionnais",
+"pays_logo": "FR"
+},
+{
+"ancien": "AD San Juan",
+"pays": "ES",
+"nouveau": "Agrupación Deportiva San Juan",
+"pays_logo": "ES"
+},
+{
+"ancien": "CD Laguna de Tenerife",
+"pays": "ES",
+"nouveau": "Club Deportivo Laguna S.A.D.",
+"pays_logo": "ES"
+},
+{
+"ancien": "Paganese Calcio 1926",
+"pays": "IT",
+"nouveau": "Paganese Calcio",
+"pays_logo": "IT"
+},
+{
+"ancien": "Pallokerho Keski-Uusimaa",
+"pays": "FI",
+"nouveau": "PK Keski-Uusimaa",
+"pays_logo": "FI"
+},
+{
+"ancien": "UJA Maccabi Paris Métropole",
+"pays": "FR",
+"nouveau": "Union de la jeunesse arménienne Maccabi Paris Métropole",
+"pays_logo": "FR"
+},
+{
+"ancien": "A.C. Sambonifacese",
+"pays": "IT",
+"nouveau": "Associazione Calcio Sambonifacese",
+"pays_logo": "IT"
+},
+{
+"ancien": "Leiknir Reykjavík",
+"pays": "IS",
+"nouveau": "Íþróttafélagið Leiknir",
+"pays_logo": "IS"
+},
+{
+"ancien": "RCD Carabanchel",
+"pays": "ES",
+"nouveau": "Real Club Deportivo Carabanchel",
+"pays_logo": "ES"
+},
+{
+"ancien": "UE Cornellá",
+"pays": "ES",
+"nouveau": "Unió Esportiva Cornellá",
+"pays_logo": "ES"
+},
+{
+"ancien": "CE Premià",
+"pays": "ES",
+"nouveau": "Club Esportiu Premià",
+"pays_logo": "ES"
+},
+{
+"ancien": "U.S. Gavorrano",
+"pays": "IT",
+"nouveau": "Unione Sportiva Dilettantistica Follonica Gavorrano",
+"pays_logo": "IT"
+},
+{
+"ancien": "FC Khimik Novomoskovsk",
+"pays": "RU",
+"nouveau": "FC Khimik-Arsenal",
+"pays_logo": "RU"
+},
+{
+"ancien": "A.C. Bra",
+"pays": "IT",
+"nouveau": "Associazione Calcio Bra",
+"pays_logo": "IT"
+},
+{
+"ancien": "SK Gjøvik-Lyn",
+"pays": "NO",
+"nouveau": "Sportsklubben Gjøvik-Lyn",
+"pays_logo": "NO"
+},
+{
+"ancien": "GS Loures",
+"pays": "PT",
+"nouveau": "Grupo Sportivo de Loures",
+"pays_logo": "PT"
+},
+{
+"ancien": "A.S.D. Barletta 1922",
+"pays": "IT",
+"nouveau": "Barletta 1922",
+"pays_logo": "IT"
+},
+{
+"ancien": "F.C. Legnago Salus S.S.D.",
+"pays": "IT",
+"nouveau": "Football Club Legnago Salus",
+"pays_logo": "IT"
+},
+{
+"ancien": "F.C. Oliveira do Hospital",
+"pays": "PT",
+"nouveau": "Futebol Clube de Oliveira do Hospital",
+"pays_logo": "PT"
+},
+{
+"ancien": "CE Manresa",
+"pays": "ES",
+"nouveau": "Centre d'Esports Manresa",
+"pays_logo": "ES"
+},
+{
+"ancien": "Assyriska Föreningen i Norrköping",
+"pays": "SE",
+"nouveau": "Assyriska IF",
+"pays_logo": "SE"
+},
+{
+"ancien": "CMS Oissel",
+"pays": "FR",
+"nouveau": "Club municipal sportif d'Oissel",
+"pays_logo": "FR"
+},
+{
+"ancien": "CD Numancia B",
+"pays": "ES",
+"nouveau": "Club Deportivo Numancia de Soria \"B\"",
+"pays_logo": "ES"
+},
+{
+"ancien": "UB Conquense",
+"pays": "ES",
+"nouveau": "Unión Balompédica Conquense",
+"pays_logo": "ES"
+},
+{
+"ancien": "FK Tauras Tauragė",
+"pays": "LT",
+"nouveau": "FK Tauras",
+"pays_logo": "LT"
+},
+{
+"ancien": "KF Butrinti",
+"pays": "AL",
+"nouveau": "KS Butrinti",
+"pays_logo": "AL"
+},
+{
+"ancien": "A.C. Bellaria Igea Marina",
+"pays": "IT",
+"nouveau": "Associazione Calcio Bellaria Igea Marina",
+"pays_logo": "IT"
+},
+{
+"ancien": "Bagarmossen Kärrtorp BK",
+"pays": "SE",
+"nouveau": "Kärrtorps BK",
+"pays_logo": "SE"
+},
+{
+"ancien": "C.D. Pinhalnovense",
+"pays": "PT",
+"nouveau": "Clube Desportivo Pinhalnovense",
+"pays_logo": "PT"
+},
+{
+"ancien": "A.C.S.D. Saluzzo",
+"pays": "IT",
+"nouveau": "Associazione Calcio Sportiva Dilettantistica Saluzzo",
+"pays_logo": "IT"
+},
+{
+"ancien": "A.S.D.C. Verbania",
+"pays": "IT",
+"nouveau": "Associazione Sportiva Dilettantistica Calcio Verbania",
+"pays_logo": "IT"
+},
+{
+"ancien": "U.S. Olbia 1905",
+"pays": "IT",
+"nouveau": "Olbia Calcio 1905",
+"pays_logo": "IT"
+},
+{
+"ancien": "CDA Navalcarnero",
+"pays": "ES",
+"nouveau": "Club Deportivo Artístico Navalcarnero",
+"pays_logo": "ES"
+},
+{
+"ancien": "FC Rubin Yalta",
+"pays": "UA",
+"nouveau": "FC Rubin Yalta",
+"pays_logo": "RU"
+},
+{
+"ancien": "A.C. Isola Liri",
+"pays": "IT",
+"nouveau": "Associazione Calcio Isola Liri",
+"pays_logo": "IT"
+},
+{
+"ancien": "AD Unión Adarve Barrio del Pilar",
+"pays": "ES",
+"nouveau": "Agrupación Deportiva Unión Adarve Barrio del Pilar",
+"pays_logo": "ES"
+},
+{
+"ancien": "USC Corte",
+"pays": "FR",
+"nouveau": "Union sportive des clubs du Cortenais",
+"pays_logo": "FR"
+},
+{
+"ancien": "Vikingur Olafsiik",
+"pays": "IS",
+"nouveau": "Ungmennafélagið Víkingur",
+"pays_logo": "IS"
+},
+{
+"ancien": "FC Copenhagen",
+"pays": "DK",
+"nouveau": "F.C. København",
+"pays_logo": "DK"
+},
+{
+"ancien": "Vikingur Gota",
+"pays": "FO",
+"nouveau": "Víkingur 2008",
+"pays_logo": "FO"
+},
+{
+"ancien": "TB",
+"pays": "FO",
+"nouveau": "Tvøroyrar Bóltfelag",
+"pays_logo": "FO"
+}
+]
