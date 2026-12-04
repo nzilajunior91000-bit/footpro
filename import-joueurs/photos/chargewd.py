@@ -56,7 +56,9 @@ def main():
             if not s or not tl or (e and e < s): continue
             sel = selection(tl, tiso)
             if sel:
-                lignes.append({'j': jid, 'club': sel, 'pays': tiso, 'div': 'Sélection nationale', 'd': s, 'f': e if e or not re.search(r' (U\d\d|Olympique|B)$', sel) else s, 'm': ent(m), 'b': ent(g), 'sel': 1})
+                # Les sélections ne vont plus dans le parcours (décembre 2026) : elles sont résumées dans
+                # joueurs.selections (voir migrations/10_selections_hors_parcours.sql).
+                continue
             elif re.search(r'national|women', tl, re.I):
                 continue
             elif e and j['mini'] and e <= j['mini']:
