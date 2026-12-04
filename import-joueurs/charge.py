@@ -9,7 +9,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 PROJET = 'hokowxzyzquurnfnembq'
 AUJ = datetime.date.today()
 
-POSTES = {'Goalkeeper': 'GB', 'Defender': 'DC', 'Midfielder': 'MC', 'Attacker': 'BU'}
+POSTES = {'Goalkeeper': 'GB', 'Defender': 'DC', 'Midfielder': 'MC', 'Attacker': 'BU', 'Forward': 'BU'}
 EN_PLUS = {  # nationalités écrites autrement que dans /countries
     "cote d'ivoire": 'CI', "côte d'ivoire": 'CI', 'ivory coast': 'CI', 'congo dr': 'CD', 'dr congo': 'CD',
     'korea republic': 'KR', 'cape verde islands': 'CV', 'cape verde': 'CV', 'usa': 'US', 'united states': 'US',
