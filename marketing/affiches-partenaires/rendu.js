@@ -4,8 +4,8 @@ const fs = require('fs');
 const path = require('path');
 const dossier = __dirname;
 const blobs = {
-  '/_blob/f65eb89d5e4da3a3c005a983d45059d5': path.join(dossier, "logos/nicosia.png'),
-  '/_blob/c1c29e1ff5f3b77f833abcb97c3e6314': path.join(dossier, "logos/svoge.png'),
+  '/_blob/f65eb89d5e4da3a3c005a983d45059d5': path.join(dossier, 'logos/nicosia.png'),
+  '/_blob/c1c29e1ff5f3b77f833abcb97c3e6314': path.join(dossier, 'logos/svoge.png'),
 };
 function enHtml(source) {
   const accent = /this\.props\.accent \?\? '([^']+)'/.exec(source)[1];
