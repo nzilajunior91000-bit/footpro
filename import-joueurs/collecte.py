@@ -3,7 +3,7 @@
 import json, os, re, sys, time, urllib.request, urllib.error
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.join(BASE, 'raw')
+RAW = os.path.join(BASE, os.environ.get('DOSSIER', 'raw'))
 os.makedirs(RAW, exist_ok=True)
 MARGE = int(os.environ.get('MARGE', '1200'))  # requêtes laissées au site chaque jour
 
@@ -68,7 +68,7 @@ def sur(lg):
 
 def main():
     from concurrent.futures import ThreadPoolExecutor
-    ligues = json.load(open(os.path.join(BASE, 'keep.json')))
+    ligues = json.load(open(os.path.join(BASE, os.environ.get('LISTE', 'keep.json'))))
     with ThreadPoolExecutor(3) as ex:
         list(ex.map(sur, ligues))
     print('QUOTA ATTEINT' if STOP else 'TERMINE', flush=True)
