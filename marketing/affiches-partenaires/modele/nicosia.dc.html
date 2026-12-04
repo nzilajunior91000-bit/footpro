@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Annonce du club partenaire</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#5b9dff}a:hover{color:#ffffff}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; position: relative; overflow: hidden; background: #081124; font-family: Inter, system-ui, sans-serif; color: #ffffff">
+  <div style="position: absolute; left: -2px; top: 540px; width: 1080px; height: 810px; background: #081124; clip-path: polygon(0 150px, 100% 0, 100% 100%, 0 100%)"></div>
+  <div aria-hidden="true" style="position: absolute; left: 0; top: 540px; width: 1080px; height: 160px; background: {{accent}}; clip-path: polygon(0 150px, 100% 0, 100% 14px, 0 164px)"></div>
+
+  <div style="position: absolute; left: 640px; top: 330px; width: 360px; height: 360px; border-radius: 50%; background: #ffffff; border: 12px solid #081124; box-sizing: border-box; display: flex; align-items: center; justify-content: center; box-shadow: 0 24px 60px rgba(0,0,0,0.5)">
+    <img src="/_blob/f65eb89d5e4da3a3c005a983d45059d5" alt="Logo de l'ASD Polisportiva Nicosia" style="width: 250px; height: 250px; object-fit: contain">
+  </div>
+
+  <div style="position: absolute; left: 72px; top: 735px; right: 72px; display: flex; flex-direction: column; gap: 18px">
+    <div style="align-self: flex-start; background: {{accent}}; color: #ffffff; font-size: 24px; font-weight: 800; letter-spacing: 0.14em; padding: 10px 22px; border-radius: 8px; transform: skewX(-10deg)">NOUVEAU CLUB PARTENAIRE</div>
+    <h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 148px; line-height: 0.88; font-weight: 900; font-style: italic; text-transform: uppercase; letter-spacing: -0.005em">Bienvenue,<br><span style="color: #ff4d57">Nicosia !</span></h1>
+    <p style="margin: 6px 0 0; font-size: 30px; line-height: 1.35; color: #c9d2e3">L’ASD Polisportiva Nicosia rejoint la famille FOOTPRO.</p>
+  </div>
+
+  <div style="position: absolute; left: 72px; right: 72px; top: 1150px; display: flex; flex-wrap: wrap; gap: 12px">
+    <div style="display: flex; align-items: center; gap: 10px; background: #111d35; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 10px 16px; font-size: 20px; font-weight: 600">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ff4d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Nicosia, Sicile
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px; background: #111d35; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 10px 16px; font-size: 20px; font-weight: 600">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ff4d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"></path></svg>Promozione – Girone B
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px; background: #111d35; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; padding: 10px 16px; font-size: 20px; font-weight: 600">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#ff4d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="6"></ellipse><ellipse cx="12" cy="12" rx="4" ry="2.4"></ellipse><path d="M2 12h20"></path></svg>Stade Stefano La Motta
+    </div>
+  </div>
+
+  <div style="position: absolute; left: 72px; right: 72px; bottom: 52px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 22px">
+    <span style="font-size: 22px; font-weight: 700; letter-spacing: 0.16em; color: #7d8aa3">FOOTPRO.SITE</span>
+    <span style="font-size: 22px; font-weight: 600; color: #7d8aa3">@polisportivanicosia</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#d6202a","options":["#d6202a","#0b5cff","#15803d"]},"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#d6202a' };
+  }
+}
+</script>
+</body>
+</html>
