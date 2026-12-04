@@ -17,3 +17,7 @@ begin
 end $$;
 revoke all on function public.consommer_jeton_depot(text) from public, anon, authenticated;
 grant execute on function public.consommer_jeton_depot(text) to service_role;
+-- Aussi le logo d'un compte club, rangé dans le dossier du compte.
+alter table outils.jetons_depot drop constraint if exists jetons_depot_chemin_check;
+alter table outils.jetons_depot add constraint jetons_depot_chemin_check
+  check (chemin ~ '^(logos-clubs|[0-9a-f-]{36})/[0-9a-f-]{36}\.(png|jpg|webp)$');
