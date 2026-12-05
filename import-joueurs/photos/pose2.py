@@ -10,11 +10,17 @@ LIMITE = int(sys.argv[1]) if len(sys.argv) > 1 else 10**9
 def sql(q):
     req = urllib.request.Request(f'https://api.supabase.com/v1/projects/{PROJET}/database/query', data=json.dumps({'query': q}).encode(),
                                  method='POST', headers={'content-type': 'application/json', 'User-Agent': 'footpro-import'})
-    try:
-        with urllib.request.urlopen(req, timeout=600) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        print('SQL', e.code, e.read()[:400], flush=True); raise
+    for essai in range(30):  # l'API de Supabase renvoie parfois 502/503 : on réessaie
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            print('SQL', e.code, e.read()[:200], flush=True)
+            if e.code < 500 or essai == 29: raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            print('SQL reseau', e, flush=True)
+            if essai == 29: raise
+        time.sleep(min(60, 5 * (essai + 1)))
 
 def libre(lic):
     l = (lic or '').lower()
