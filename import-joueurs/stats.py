@@ -3,7 +3,7 @@
 
 Usage : stats.py DOSSIER [--carriere]   (DOSSIER : fichiers de /players?league&season)
 """
-import glob, json, os, sys, urllib.request
+import time, glob, json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from charge import iso
 RENOMME = {(x['ancien'], x['pays']): x['nouveau'] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'logos', 'plan2.json')))}
@@ -15,8 +15,17 @@ def sql(q):
     req = urllib.request.Request(f'https://api.supabase.com/v1/projects/{PROJET}/database/query',
                                  data=json.dumps({'query': q}).encode(), method='POST',
                                  headers={'content-type': 'application/json', 'User-Agent': 'footpro-import'})
-    with urllib.request.urlopen(req, timeout=600) as r:
-        return json.load(r)
+    for essai in range(30):  # l'API de Supabase renvoie parfois 502/503 : on réessaie
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            print('SQL', e.code, e.read()[:200], flush=True)
+            if e.code < 500 or essai == 29: raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            print('SQL reseau', e, flush=True)
+            if essai == 29: raise
+        time.sleep(min(60, 5 * (essai + 1)))
 
 
 def main():
