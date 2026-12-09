@@ -247,7 +247,7 @@ def apercu_sdr(out):
 
 def lecteurs():
     # Nettoyage léger du bruit et des défauts de compression du téléphone (avant tout le reste).
-    debruit = 'hqdn3d=2:1.5:5:4,' if Q.get('debruitage', True) else ''
+    debruit = 'hqdn3d=2:1.5:5:4,' if Q.get('debruitage', False) else ''
     d = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', SRC, '-vf', debruit + 'scale=in_range=tv:out_range=pc:in_color_matrix=bt2020:out_color_matrix=bt2020,format=rgb48le', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
     m = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', CONF.get('masque', 'masque.mkv'), '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], stdout=subprocess.PIPE)
     while True:
@@ -258,9 +258,9 @@ def lecteurs():
 # Rendu « caméra » : arrière-plan flouté comme avec un objectif pro (le lointain plus que le sol proche),
 # netteté renforcée sur la personne.
 Q = CONF.get('qualite', {})
-FLOU = float(Q.get('flou_fond', 3))
+FLOU = float(Q.get('flou_fond', 0))
 MARGE = int(Q.get('marge', 18))
-NET = float(Q.get('nettete', 0.6))
+NET = float(Q.get('nettete', 0))
 _y = np.linspace(0, 1, H, dtype=np.float32)
 POIDS_FLOU = np.clip(1 - (_y - 0.5) / 0.5 * 0.85, 0.15, 1)[:, None, None]  # lointain (haut) : 100 %, sol proche : 15 %
 
