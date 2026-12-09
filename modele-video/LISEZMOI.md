@@ -7,7 +7,9 @@ Le style de la vidéo d'annonce App Store, réutilisable pour une nouvelle vidé
 - Des captures du site flottent à côté de la personne, et des pastilles blanches s'affichent devant elle.
 - Pour le son : la voix seule, sans musique, avec des effets discrets et un écho sur le dernier mot.
 
-Exemple fini : `../videos/footpro-app-store-v2-leger.mp4`.
+Rendu « caméra » : l'arrière-plan est légèrement flouté comme avec un objectif pro, le bruit du téléphone est nettoyé, la personne est plus nette, et la vidéo est encodée une seule fois en HEVC 10 bits HDR. Réglages possibles dans `config.json`, rubrique `"qualite"` : `flou_fond` (5 par défaut, 0 = pas de flou), `nettete` (0,6), `debruitage` (true) et `crf` (16 ; plus petit = plus lourd et plus fidèle).
+
+Exemple fini : `../videos/footpro-app-store-v3.mp4`.
 
 ## Il faut
 

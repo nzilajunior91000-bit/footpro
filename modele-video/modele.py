@@ -246,16 +246,41 @@ def apercu_sdr(out):
     return Image.fromarray((np.clip(sr, 0, 1) * 255).astype(np.uint8))
 
 def lecteurs():
-    d = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', SRC, '-vf', 'scale=in_range=tv:out_range=pc:in_color_matrix=bt2020:out_color_matrix=bt2020,format=rgb48le', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
+    # Nettoyage léger du bruit et des défauts de compression du téléphone (avant tout le reste).
+    debruit = 'hqdn3d=2:1.5:5:4,' if Q.get('debruitage', True) else ''
+    d = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', SRC, '-vf', debruit + 'scale=in_range=tv:out_range=pc:in_color_matrix=bt2020:out_color_matrix=bt2020,format=rgb48le', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE)
     m = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', CONF.get('masque', 'masque.mkv'), '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], stdout=subprocess.PIPE)
     while True:
         b = d.stdout.read(W * H * 6); mb = m.stdout.read(W * H)
         if len(b) < W * H * 6 or len(mb) < W * H: break
         yield np.frombuffer(b, np.uint16).reshape(H, W, 3), np.frombuffer(mb, np.uint8).reshape(H, W)
 
+# Rendu « caméra » : arrière-plan flouté comme avec un objectif pro (le lointain plus que le sol proche),
+# netteté renforcée sur la personne.
+Q = CONF.get('qualite', {})
+FLOU = float(Q.get('flou_fond', 5))
+NET = float(Q.get('nettete', 0.6))
+_y = np.linspace(0, 1, H, dtype=np.float32)
+POIDS_FLOU = np.clip(1 - (_y - 0.55) / 0.45 * 0.75, 0.25, 1)[:, None, None]  # haut : 100 %, bas : 25 %
+
+def camera(frame, msk):
+    import cv2
+    m = msk[..., None]
+    if NET > 0:
+        doux = cv2.GaussianBlur(frame, (0, 0), 1.3)
+        frame = frame + NET * (frame - doux) * m
+    if FLOU > 0:
+        # flou « sans la personne » : ses couleurs ne débordent pas sur le fond (pas de halo autour d'elle)
+        bg = (1 - m)
+        fond = cv2.GaussianBlur(frame * bg, (0, 0), FLOU) / np.maximum(cv2.GaussianBlur(bg, (0, 0), FLOU)[..., None], 1e-3)
+        k = (1 - m) * POIDS_FLOU
+        frame = frame * (1 - k) + fond * k
+    return frame
+
 def image(t, src16, masque8):
     frame = src16.astype(np.float32)
     msk = masque8.astype(np.float32) / 255.0
+    frame = camera(frame, msk)
     derriere = Image.new('RGBA', (W, H), (0, 0, 0, 0)); devant = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     cartes(derriere, t); textes(derriere, devant, t); lignes_bas(devant, t); pastilles(devant, t)
     composer(frame, derriere, msk)
@@ -273,8 +298,10 @@ if __name__ == '__main__':
             if i > max(voulu): break
         sys.exit()
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb48le', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                            '-vf', 'scale=in_range=pc:out_range=tv:in_color_matrix=bt2020:out_color_matrix=bt2020,format=yuv420p',
-                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-profile:v', 'high',
+                            # Un seul encodage, en HEVC 10 bits (le format des iPhone) : pas de dégradation en cascade.
+                            '-vf', 'scale=in_range=pc:out_range=tv:in_color_matrix=bt2020:out_color_matrix=bt2020,format=yuv420p10le',
+                            '-c:v', 'libx265', '-preset', 'slow', '-crf', str(Q.get('crf', 16)), '-tag:v', 'hvc1',
+                            '-x265-params', 'colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error',
                             '-color_primaries', 'bt2020', '-color_trc', 'arib-std-b67', '-colorspace', 'bt2020nc', '-color_range', 'tv',
                             'image_seule.mp4'], stdin=subprocess.PIPE)
     dernier = None; gen = lecteurs()
