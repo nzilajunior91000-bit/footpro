@@ -1,0 +1,64 @@
+{
+  "video": "ma-video.mp4",
+  "sortie": "resultat.mp4",
+  "fin": 44.6,
+  "phrases": [
+    [0.32, 2.25, "Les gars, j’ai une", "bonne nouvelle", 1.06],
+    [2.32, 5.12, "FOOTPRO est enfin", "disponible", 3.24],
+    [5.24, 7.65, "Cette appli te permet de faire", "3 choses", 6.60],
+    [7.80, 9.62, "Voir qui consulte", "ton profil", 8.74],
+    [9.66, 11.68, "Entrer en relation avec des", "agents", 10.92],
+    [11.74, 13.05, "Pouvoir chercher des", "clubs", 12.42],
+    [13.20, 15.00, "Le principe est", "simple", 14.10],
+    [15.06, 16.12, "T’auras des", "opportunités", 15.44],
+    [16.16, 18.32, "Tu pourras les saisir", "n’importe quand", 17.42],
+    [18.38, 20.76, "T’es", "gardien ?", 18.50],
+    [20.80, 22.92, "T’es", "milieu ?", 20.92],
+    [22.96, 25.35, "T’es", "attaquant ?", 23.10],
+    [25.44, 29.08, "Malheureusement", "90%", 26.30],
+    [29.16, 31.20, "Mais avec FOOTPRO, j’ai", "la solution", 30.30],
+    [31.28, 33.10, "Tu crées ton", "CV", 31.76],
+    [33.12, 35.12, "Et tu postules", "directement", 33.78],
+    [35.18, 36.62, "Rejoins la", "team FOOTPRO", 35.64],
+    [36.66, 40.72, "Fais-toi enfin", "repérer", 37.20],
+    [40.78, 44.6, "Pour tenter ta chance de", "réussir", 42.36]
+  ],
+  "heros_devant": ["CV"],
+  "lignes_bas": [
+    [27.05, 29.08, "des footballeurs amateurs", 760],
+    [27.90, 29.08, "ne savent pas où chercher", 840]
+  ],
+  "cartes": [
+    [7.90, 9.62, "fiche2", "TA FICHE", "g", false],
+    [9.70, 11.68, "agents", "AGENTS", "d", false],
+    [11.78, 13.05, "clubs", "CLUBS", "g", false],
+    [15.10, 18.32, "opps", "OPPORTUNITÉS", "d", false],
+    [31.30, 35.12, "fiche", "TON CV FOOTPRO", "d", true]
+  ],
+  "icone": [2.32, 5.12],
+  "pastilles": [
+    [4.44, 5.12, "Disponible sur l’App Store", "icone", null, 1520],
+    [8.40, 9.62, "Un agent a consulté ta fiche", "👀", null, 1560],
+    [42.80, 99, "Disponible sur l’App Store", "icone", null, 1480],
+    [43.15, 99, "footpro.site", null, "Rejoindre", 1610]
+  ],
+  "postuler": [
+    ["Gardien", 19.28, 20.32, 20.76],
+    ["Milieu", 21.50, 22.34, 22.92],
+    ["Attaquant", 23.80, 24.70, 25.35]
+  ],
+  "mots_cotes": [
+    ["Clubs", 37.82, 40.72, "g", 1000],
+    ["Agents", 38.32, 40.72, "d", 1110],
+    ["Recruteurs", 38.72, 40.72, "g", 1230],
+    ["Directeurs sportifs", 39.70, 40.72, "d", 1350]
+  ],
+  "echo": [42.30, 43.42],
+  "sons": [
+    ["whoosh", 1.0, 0.25], ["whoosh", 3.18, 0.3], ["ding", 4.44, 0.35], ["whoosh", 6.52, 0.25], ["swoosh", 7.85, 0.3], ["ding", 8.40, 0.4],
+    ["swoosh", 9.68, 0.3], ["swoosh", 11.76, 0.3], ["whoosh", 14.02, 0.25], ["swoosh", 15.10, 0.3], ["whoosh", 17.35, 0.22],
+    ["pop", 19.28, 0.35], ["tap", 20.30, 0.45], ["stamp", 20.42, 0.35], ["pop", 21.50, 0.35], ["tap", 22.32, 0.45], ["stamp", 22.44, 0.35],
+    ["pop", 23.80, 0.35], ["tap", 24.68, 0.45], ["stamp", 24.80, 0.35], ["boom", 26.22, 0.4], ["whoosh", 30.22, 0.25], ["swoosh", 31.32, 0.3],
+    ["whoosh", 35.56, 0.28], ["pop", 37.80, 0.35], ["pop", 38.30, 0.35], ["pop", 38.70, 0.35], ["pop", 39.68, 0.38], ["ding", 42.80, 0.35]
+  ]
+}
