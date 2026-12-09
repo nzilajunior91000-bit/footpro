@@ -258,22 +258,30 @@ def lecteurs():
 # Rendu « caméra » : arrière-plan flouté comme avec un objectif pro (le lointain plus que le sol proche),
 # netteté renforcée sur la personne.
 Q = CONF.get('qualite', {})
-FLOU = float(Q.get('flou_fond', 5))
+FLOU = float(Q.get('flou_fond', 3))
+MARGE = int(Q.get('marge', 18))
 NET = float(Q.get('nettete', 0.6))
 _y = np.linspace(0, 1, H, dtype=np.float32)
-POIDS_FLOU = np.clip(1 - (_y - 0.55) / 0.45 * 0.75, 0.25, 1)[:, None, None]  # haut : 100 %, bas : 25 %
+POIDS_FLOU = np.clip(1 - (_y - 0.5) / 0.5 * 0.85, 0.15, 1)[:, None, None]  # lointain (haut) : 100 %, sol proche : 15 %
 
+_PROTEGE = None
 def camera(frame, msk):
+    """Flou d'arrière-plan doux + netteté sur la personne. La zone protégée (personne + marge de sécurité) est
+    lissée dans le temps : le flou ne mord jamais sur la tête, les cheveux ou les mains, et ne scintille pas."""
     import cv2
+    global _PROTEGE
     m = msk[..., None]
     if NET > 0:
         doux = cv2.GaussianBlur(frame, (0, 0), 1.3)
         frame = frame + NET * (frame - doux) * m
     if FLOU > 0:
-        # flou « sans la personne » : ses couleurs ne débordent pas sur le fond (pas de halo autour d'elle)
-        bg = (1 - m)
+        p = cv2.dilate(msk, np.ones((MARGE * 2 + 1, MARGE * 2 + 1), np.uint8))           # marge autour de la silhouette
+        p = cv2.GaussianBlur(p, (0, 0), MARGE * 0.6)                                       # bord très progressif
+        p = np.maximum(p, msk)
+        _PROTEGE = p if _PROTEGE is None else np.maximum(p, 0.6 * _PROTEGE + 0.4 * p)      # stable d'une image à l'autre
+        bg = (1 - msk)[..., None]
         fond = cv2.GaussianBlur(frame * bg, (0, 0), FLOU) / np.maximum(cv2.GaussianBlur(bg, (0, 0), FLOU)[..., None], 1e-3)
-        k = (1 - m) * POIDS_FLOU
+        k = (1 - _PROTEGE[..., None]) * POIDS_FLOU
         frame = frame * (1 - k) + fond * k
     return frame
 
