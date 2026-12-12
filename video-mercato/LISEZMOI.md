@@ -1,7 +1,7 @@
 # Vidéo « Bientôt sur l'App Store – Mercato » (40 s, 9:16)
 
-- `assets/index.html` : l'animation (vraies cartes de footpro.site dans `assets/`), timing calé sur la voix (`assets/data.js`).
-- `tts2.py` : voix off ElevenLabs avec la voix clonée du présentateur (modèle eleven_v3) ; `python3 mix.py clone_v3.mp3 timing2.json` : mixage voix + effets.
-- `render.cjs` : rendu des images (`node render.cjs`, ou `node render.cjs stills 2.5 10` pour des aperçus).
-- `audio.wav` : voix + effets discrets (sans musique), à −14 LUFS.
-- Assemblage : `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -shortest sortie.mp4`
+- `tts3.py` : voix off en une seule prise continue (voix clonée du présentateur, ElevenLabs eleven_v3) → `take2.mp3` + `take2.json`.
+- `assets/data.js` : temps de chaque mot et découpage des scènes, calés sur la voix.
+- `python3 mix3.py take2.mp3 timing3.json` : mixage voix + effets discrets (sans musique) → `audio.wav`.
+- `./prep_clip.sh video-du-joueur.mp4 12.5 "Prénom Nom" "Poste · Club"` : met 3,6 s d'une vraie vidéo de joueur dans le lecteur de la scène « profil complet ». Sans clip, le lecteur montre la photo.
+- `node render.cjs` → `video.mp4`, puis `ffmpeg -i video.mp4 -i audio.wav -c:v copy -c:a aac -b:a 192k -shortest sortie.mp4`.

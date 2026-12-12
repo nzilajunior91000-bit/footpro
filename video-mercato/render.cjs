@@ -8,7 +8,7 @@ const stills = process.argv[2]==='stills' ? process.argv.slice(3).map(Number) : 
   const p = await b.newPage({ viewport:{width:1080,height:1920}, deviceScaleFactor:1 });
   await p.goto('file://'+dir+'/index.html'); await p.waitForLoadState('networkidle');
   await p.evaluate(()=>document.fonts.ready); await p.waitForTimeout(500);
-  if (stills) { for (const t of stills) { await p.evaluate(t=>window.renderAt(t),t); await p.screenshot({path:`st/s-${t.toFixed(2)}.jpg`,type:'jpeg',quality:80}); } await b.close(); return; }
+  if (stills) { for (const t of stills) { await p.evaluate(t=>window.renderAt(t),t); await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>r()))); await p.screenshot({path:`st/s-${t.toFixed(2)}.jpg`,type:'jpeg',quality:80}); } await b.close(); return; }
   const ff = spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate',String(FPS*SUB),'-c:v','mjpeg','-i','-','-vf',`tmix=frames=${SUB},fps=${FPS}`,'-c:v','libx264','-preset','medium','-crf','16','-pix_fmt','yuv420p','video.mp4'],{stdio:['pipe','inherit','inherit']});
   const done=new Promise(r=>ff.on('close',r));
   const N=FPS*SUB*DUR;

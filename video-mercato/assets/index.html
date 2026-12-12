@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="fonts.css">
-<script src="data.js"></script>
+<script src="data.js"></script><script src="clip.js" onerror="0"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#050d22}
@@ -122,7 +122,7 @@ body{font-family:Inter,sans-serif;color:#fff;position:relative}
   <div class="chip" id="ch1" style="left:30px;top:560px"><b>✓</b>Parcours</div>
   <div class="chip" id="ch2" style="left:560px;top:880px"><b>✓</b>Stats vérifiées</div>
   <div class="chip" id="ch3" style="left:40px;top:1200px"><b style="background:#0b6cff">▶</b>Vidéo complète</div>
-  <div id="vid"><div id="vidimg"></div><div class="shade"></div><span class="live">▶ VIDÉO</span><div id="play"></div>
+  <div id="vid"><div id="vidimg"></div><img id="clipimg" style="position:absolute;left:0;top:0;display:none;object-fit:cover"><div class="shade"></div><span class="live">▶ VIDÉO</span><div id="play"></div>
     <div class="lbl">Bradley Mazikou<small>Latéral gauche · Servette FC</small></div><div class="tm" id="tm">0:00 / 3:24</div>
     <div class="bar"><i id="barf"></i><u id="barh"></u></div></div>
 </div>
@@ -175,7 +175,7 @@ function pop(el,t,t0,{dur=.45,dy=60,ds=.6,r0=0,r=0,x=0,y=0,blur=12}={}){ const p
 const VO=window.VO;
 function W(word,from=0){ for(const w of VO){ if(w[1]>=from && w[0].toLowerCase().replace(/[^\p{L}']/gu,'')===word) return w[1]; } return from; }
 
-const SC=[[0,3.3],[3.3,7.4],[7.4,13.4],[13.4,20.0],[20.0,26.8],[26.8,30.8],[30.8,40.5]];
+const SC=window.SC;
 // ---- captions: build chunks
 const toks=[];
 for(let i=0;i<VO.length;i++){ let [w,a,b,k]=VO[i];
@@ -189,7 +189,7 @@ toks.forEach((tk,i)=>{ cur.push(tk); const nx=toks[i+1]; if(tk.end||cur.length>=
 chunks.forEach((c,i)=>{ c.a=c[0].a-.06; const nx=chunks[i+1]; c.z=Math.min(c[c.length-1].b+.45, nx?nx[0].a-.06:99); });
 let lastChunk=null;
 function caption(t){ const box=$('cap'); const c=chunks.find(c=>t>=c.a&&t<c.z);
-  if(t>36.1){box.innerHTML='';lastChunk=null;return;}
+  if(t>window.TEND-.25){box.innerHTML='';lastChunk=null;return;}
   if(c!==lastChunk){ box.innerHTML=c?c.map(w=>`<span>${w.txt}</span>`).join(''):''; lastChunk=c; }
   if(!c) return;
   [...box.children].forEach((sp,i)=>{ const w=c[i]; const p=seg(t,w.a-.04,w.a+.14);
@@ -211,7 +211,7 @@ function sceneT(t,i){ const [a,b]=SC[i]; const el=$('s'+(i+1));
   el.style.opacity=cl(pin*3)*(1-pout*pout*.9); el.style.transform=`translateY(${y}px) scale(${s})`; el.style.filter=blur>.3?`blur(${blur}px)`:'none';
   return t-a; }
 
-window.renderAt=function(t){
+window.renderAt=function(t){ let wait=null;
   // background
   $('g1').style.transform=`translate(${-110+Math.sin(t*.5)*160}px,${380+Math.cos(t*.37)*180}px)`;
   $('g2').style.transform=`translate(${380+Math.cos(t*.43)*200}px,${1100+Math.sin(t*.31)*220}px)`;
@@ -314,9 +314,16 @@ window.renderAt=function(t){
     // video pops out
     const pv=seg(t,tv+.2,tv+.7); const vid=$('vid');
     set(vid,{y:lerp(300,0,eo(pv)),s:lerp(.4,1,back(pv)),o:cl(pv*3),r:lerp(-6,0,eo(pv))});
+    if(window.CLIP){ const C=window.CLIP, ci=$('clipimg'); const v=$('vid');
+      v.style.left='40px'; v.style.width='1000px'; v.style.height='740px'; v.style.top='520px';
+      ci.style.display='block'; ci.style.width='1000px'; ci.style.height='562px'; $('vidimg').style.display='none';
+      v.querySelector('.shade').style.background='linear-gradient(transparent 62%,rgba(0,0,0,.9) 80%)';
+      v.querySelector('.lbl').style.top='590px'; $('tm').style.top='600px'; v.querySelector('.bar').style.top='690px'; $('play').style.left='420px'; $('play').style.top='200px';
+      const fi=Math.min(C.n,Math.max(1,1+Math.floor((t-(tv+.25))*C.fps))); const src='clip/f'+String(fi).padStart(4,'0')+'.jpg';
+      if(!ci.src.endsWith(src)){ ci.src=src; wait=ci.decode().catch(()=>{}); } }
     $('vidimg').style.transform=`scale(${1.05+Math.max(0,t-tv)*.05}) translateY(${Math.max(0,t-tv)*-4}px)`;
-    const playing=t>tv+1.1; const prog=cl((t-tv-1.1)/1.0)*0.12 + cl((t-tv-1.1)*.03,0,1)*0; const pr=playing?cl((t-tv-1.1)*.06,0,1):0;
-    const pq=seg(t,tv+.9,tv+1.15); set('play',{s:lerp(1,1.6,pq),o:1-pq});
+    const playing=window.CLIP?t>tv+.25:t>tv+1.1; const prog=cl((t-tv-1.1)/1.0)*0.12 + cl((t-tv-1.1)*.03,0,1)*0; const pr=playing?cl((t-tv-(window.CLIP?.25:1.1))*.06,0,1):0;
+    const pq=window.CLIP?seg(t,tv+.15,tv+.4):seg(t,tv+.9,tv+1.15); set('play',{s:lerp(1,1.6,pq),o:1-pq});
     $('barf').style.width=(pr*100)+'%'; $('barh').style.left=`calc(${pr*100}% - 14px)`;
     const secs=Math.floor(pr*204); $('tm').textContent=`${Math.floor(secs/60)}:${String(secs%60).padStart(2,'0')} / 3:24`;
   }
@@ -332,7 +339,7 @@ window.renderAt=function(t){
   // S7
   u=sceneT(t,6);
   if(u!==null){
-    const s0=SC[6][0]; const tne=W('ne',s0), tme=W('mercato',s0), tcr=W('crée',s0), tf=W('footpro',s0), tend=36.35;
+    const s0=SC[6][0]; const tne=W('ne',s0), tme=W('mercato',s0), tcr=W('crée',s0), tf=W('footpro',s0), tend=window.TEND;
     const out1=seg(t,tcr-.3,tcr);
     const p1=seg(t,tne-.1,tne+.2); set('c_ne',{s:lerp(1.8,1,eo(p1)),o:cl(p1*3)*(1-out1),b:14*(1-eo(p1))+out1*10,y:-out1*100});
     const p2=seg(t,tme-.1,tme+.2); const sh=t>tme+.2?Math.sin((t-tme)*55)*Math.max(0,1-(t-tme-.2)*3.5)*14:0;
@@ -354,6 +361,7 @@ window.renderAt=function(t){
     pop($('eurl'),t,tend+.7,{dy:30}); pop($('eslo'),t,tend+.9,{dy:30});
     $('elogo').style.filter=`drop-shadow(0 0 ${40+20*Math.sin(t*3)}px rgba(47,155,255,.7))`;
   }
+  return wait;
 };
 window.renderAt(0);
 </script></body></html>
