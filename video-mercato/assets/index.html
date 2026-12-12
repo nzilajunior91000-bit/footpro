@@ -312,20 +312,22 @@ window.renderAt=function(t){ let wait=null;
     pop($('ch1'),t,tp-.05,{dy:20,x:0,r0:-10,r:-4}); pop($('ch2'),t,tst-.05,{dy:20,r0:10,r:3});
     pop($('ch3'),t,tv-.1,{dy:20,r0:-8,r:-3});
     // video pops out
-    const pv=seg(t,tv+.2,tv+.7); const vid=$('vid');
+    const pv=window.CLIP?seg(t,tv-.15,tv+.3):seg(t,tv+.2,tv+.7); const vid=$('vid');
     set(vid,{y:lerp(300,0,eo(pv)),s:lerp(.4,1,back(pv)),o:cl(pv*3),r:lerp(-6,0,eo(pv))});
     if(window.CLIP){ const C=window.CLIP, ci=$('clipimg'); const v=$('vid');
       v.style.left='40px'; v.style.width='1000px'; v.style.height='740px'; v.style.top='520px';
       ci.style.display='block'; ci.style.width='1000px'; ci.style.height='562px'; $('vidimg').style.display='none';
       v.querySelector('.shade').style.background='linear-gradient(transparent 62%,rgba(0,0,0,.9) 80%)';
       v.querySelector('.lbl').style.top='590px'; $('tm').style.top='600px'; v.querySelector('.bar').style.top='690px'; $('play').style.left='420px'; $('play').style.top='200px';
-      const fi=Math.min(C.n,Math.max(1,1+Math.floor((t-(tv+.25))*C.fps))); const src='clip/f'+String(fi).padStart(4,'0')+'.jpg';
+      const fi=Math.min(C.n,Math.max(1,1+Math.floor((t-(tv+.05))*C.fps))); const src='clip/f'+String(fi).padStart(4,'0')+'.jpg';
       if(!ci.src.endsWith(src)){ ci.src=src; wait=ci.decode().catch(()=>{}); } }
     $('vidimg').style.transform=`scale(${1.05+Math.max(0,t-tv)*.05}) translateY(${Math.max(0,t-tv)*-4}px)`;
-    const playing=window.CLIP?t>tv+.25:t>tv+1.1; const prog=cl((t-tv-1.1)/1.0)*0.12 + cl((t-tv-1.1)*.03,0,1)*0; const pr=playing?cl((t-tv-(window.CLIP?.25:1.1))*.06,0,1):0;
-    const pq=window.CLIP?seg(t,tv+.15,tv+.4):seg(t,tv+.9,tv+1.15); set('play',{s:lerp(1,1.6,pq),o:1-pq});
+    const playing=window.CLIP?t>tv+.05:t>tv+1.1; const prog=cl((t-tv-1.1)/1.0)*0.12 + cl((t-tv-1.1)*.03,0,1)*0; const pr=playing?cl((t-tv-(window.CLIP?.25:1.1))*.06,0,1):0;
+    const pq=window.CLIP?seg(t,tv-.05,tv+.2):seg(t,tv+.9,tv+1.15); set('play',{s:lerp(1,1.6,pq),o:1-pq});
     $('barf').style.width=(pr*100)+'%'; $('barh').style.left=`calc(${pr*100}% - 14px)`;
-    const secs=Math.floor(pr*204); $('tm').textContent=`${Math.floor(secs/60)}:${String(secs%60).padStart(2,'0')} / 3:24`;
+    const C=window.CLIP; let secs=Math.floor(pr*204), tot='3:24', prr=pr;
+    if(C){ const el=Math.max(0,t-(tv+.05)); secs=Math.floor(C.start+el); prr=(C.start+el)/C.dur; tot=Math.floor(C.dur/60)+':'+String(C.dur%60).padStart(2,'0'); $('barf').style.width=(prr*100)+'%'; $('barh').style.left=`calc(${prr*100}% - 14px)`; }
+    $('tm').textContent=`${Math.floor(secs/60)}:${String(secs%60).padStart(2,'0')} / ${tot}`;
   }
   // S6
   u=sceneT(t,5);

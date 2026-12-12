@@ -9,7 +9,7 @@ tp=W('postuler',SC[2]); tl=W('tout',SC[3]); tv=W('vidéo',SC[4]); tm=W('mercato'
 ev=[('whoosh',c-0.12,0.18) for c in SC[1:7]]
 ev+=[('pop',0.05,0.3),('pop',0.22,0.3),('pop',0.39,0.3),('stamp',W('store')-0.35,0.25),('stamp',tm-0.08,0.35),('pop',W('ouvrir',SC[1])-0.25,0.2),('swoosh',W('opportunités',SC[2])+0.1,0.18)]
 for ta in [tp-.15,tp+.75,tp+1.45]: ev+=[('tap',ta,0.3),('ding',ta+0.12,0.13)]
-ev+=[('swoosh',W('agent',SC[3])-0.2,0.18),('swoosh',W('club',SC[3])-0.05,0.18),('stamp',tl-0.15,0.3),('pop',W('parcours',SC[4])-0.05,0.2),('pop',W('stats',SC[4])-0.05,0.2),('swoosh',tv+0.2,0.25),
+ev+=[('swoosh',W('agent',SC[3])-0.2,0.18),('swoosh',W('club',SC[3])-0.05,0.18),('stamp',tl-0.15,0.3),('pop',W('parcours',SC[4])-0.05,0.2),('pop',W('stats',SC[4])-0.05,0.2),('swoosh',tv-0.15,0.25),
      ('stamp',W('joueurs',SC[5])-0.12,0.3),('stamp',W('ne',SC[6])-0.1,0.25),('stamp',tm2-0.1,0.3),('tap',tsite+0.1,0.3),('ding',tsite+0.2,0.18),('boom',TEND,0.3)]
 SFX=sys.argv[3] if len(sys.argv)>3 else 'sfx'
 args=['ffmpeg','-y','-v','error','-i',VOF];fc=[f"[0:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay={int(OFF*1000)}:all=1,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,volume=1.6[voc]"];n=1
