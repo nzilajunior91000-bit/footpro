@@ -1,0 +1,299 @@
+{
+ "video": "source.mp4",
+ "voix": "voix.wav",
+ "sortie": "FOOTPRO_rejoins.mp4",
+ "fin": 23.3,
+ "phrases": [
+  [
+   0.0,
+   1.62,
+   "Aujourd’hui, je t’invite à rejoindre",
+   "FOOTPRO",
+   1.08
+  ],
+  [
+   1.64,
+   2.9,
+   "Pour",
+   "2 raisons",
+   1.66
+  ],
+  [
+   2.95,
+   4.4,
+   "Recruter",
+   "plus vite",
+   3.46
+  ],
+  [
+   4.45,
+   6.95,
+   "Trouver des opportunités quand t’es",
+   "sans club",
+   5.82
+  ],
+  [
+   7.0,
+   8.55,
+   "Gagner en",
+   "visibilité",
+   7.38
+  ],
+  [
+   8.6,
+   9.98,
+   "Te créer un",
+   "gros réseau",
+   9.12
+  ],
+  [
+   10.0,
+   12.9,
+   "Arrêter de paniquer à chaque",
+   "mercato",
+   12.06
+  ],
+  [
+   12.95,
+   14.9,
+   "J’invite aussi les",
+   "clubs",
+   13.58
+  ],
+  [
+   14.95,
+   17.72,
+   "Recherchez des joueurs",
+   "10x plus vite",
+   16.34
+  ],
+  [
+   17.75,
+   20.35,
+   "Créez vos détections sur",
+   "la plateforme",
+   19.42
+  ],
+  [
+   20.4,
+   23.3,
+   "10 fois plus visibles et",
+   "crédibles",
+   22.48
+  ]
+ ],
+ "heros_devant": [],
+ "cartes": [
+  [
+   4.5,
+   6.92,
+   "opps",
+   "OPPORTUNITÉS",
+   "d",
+   false
+  ],
+  [
+   7.02,
+   8.55,
+   "fiche2",
+   "TA FICHE",
+   "g",
+   false
+  ],
+  [
+   14.98,
+   17.7,
+   "fiche",
+   "FICHES JOUEURS",
+   "g",
+   true
+  ],
+  [
+   17.8,
+   20.32,
+   "clubs",
+   "CLUBS",
+   "d",
+   false
+  ]
+ ],
+ "icone": [
+  1.08,
+  2.9
+ ],
+ "pastilles": [
+  [
+   3.2,
+   4.4,
+   "Un club a consulté ta fiche",
+   "👀",
+   null,
+   1560
+  ],
+  [
+   11.3,
+   12.9,
+   "Nouvelle opportunité pour toi",
+   "🔔",
+   null,
+   1560
+  ],
+  [
+   13.6,
+   14.9,
+   "Espace club",
+   "icone",
+   "S’inscrire",
+   1560
+  ],
+  [
+   21.7,
+   99,
+   "footpro.site",
+   "icone",
+   "Rejoindre",
+   1560
+  ]
+ ],
+ "mots_cotes": [
+  [
+   "Clubs",
+   9.12,
+   9.98,
+   "g",
+   1000
+  ],
+  [
+   "Agents",
+   9.3,
+   9.98,
+   "d",
+   1110
+  ],
+  [
+   "Coachs",
+   9.5,
+   9.98,
+   "g",
+   1230
+  ]
+ ],
+ "echo": [
+  22.48,
+  23.0
+ ],
+ "sons": [
+  [
+   "whoosh",
+   1.02,
+   0.25
+  ],
+  [
+   "ding",
+   1.1,
+   0.3
+  ],
+  [
+   "whoosh",
+   1.62,
+   0.22
+  ],
+  [
+   "whoosh",
+   3.4,
+   0.25
+  ],
+  [
+   "ding",
+   3.2,
+   0.35
+  ],
+  [
+   "swoosh",
+   4.52,
+   0.3
+  ],
+  [
+   "whoosh",
+   5.76,
+   0.22
+  ],
+  [
+   "swoosh",
+   7.04,
+   0.3
+  ],
+  [
+   "whoosh",
+   9.06,
+   0.22
+  ],
+  [
+   "pop",
+   9.12,
+   0.35
+  ],
+  [
+   "pop",
+   9.3,
+   0.35
+  ],
+  [
+   "pop",
+   9.5,
+   0.35
+  ],
+  [
+   "boom",
+   12.02,
+   0.35
+  ],
+  [
+   "ding",
+   11.3,
+   0.35
+  ],
+  [
+   "whoosh",
+   13.52,
+   0.25
+  ],
+  [
+   "ding",
+   13.6,
+   0.3
+  ],
+  [
+   "swoosh",
+   15.0,
+   0.3
+  ],
+  [
+   "whoosh",
+   16.28,
+   0.25
+  ],
+  [
+   "swoosh",
+   17.82,
+   0.3
+  ],
+  [
+   "whoosh",
+   19.36,
+   0.22
+  ],
+  [
+   "whoosh",
+   22.42,
+   0.25
+  ],
+  [
+   "ding",
+   21.7,
+   0.35
+  ]
+ ],
+ "y_mot": 770,
+ "y_phrase": 580
+}
