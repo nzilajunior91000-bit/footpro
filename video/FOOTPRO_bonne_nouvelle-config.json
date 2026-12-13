@@ -1,0 +1,50 @@
+{
+ "video": "source1.mp4",
+ "voix": "voix1.wav",
+ "masque": "masque1.mkv",
+ "sortie": "FOOTPRO_bonne_nouvelle.mp4",
+ "fin": 30.93,
+ "y_mot": 770,
+ "y_phrase": 580,
+ "phrases": [
+  [0.05, 1.00, "J’ai une", "bonne nouvelle", 0.28],
+  [1.05, 3.00, "Ce que FOOTPRO te permet de", "faire", 2.32],
+  [3.04, 4.20, "T’es joueur", "amateur ?", 3.40],
+  [4.22, 5.85, "T’as pas de fiche", "Transfermarkt ?", 4.76],
+  [5.86, 8.20, "FOOTPRO, on est là", "pour toi", 7.20],
+  [8.25, 10.00, "On te crée une fiche", "de A à Z", 9.20],
+  [10.04, 12.60, "Tu seras beaucoup plus", "visible", 11.20],
+  [12.62, 16.50, "Pour les clubs, un profil plus", "esthétique", 15.30],
+  [16.60, 18.90, "C’est-à-dire avoir une", "vidéo", 18.24],
+  [18.95, 20.50, "Avoir ton", "parcours", 19.80],
+  [20.55, 22.00, "Tes statistiques en", "temps réel", 21.44],
+  [22.02, 23.95, "Et rentrer tes matchs", "chaque week-end", 22.98],
+  [24.00, 26.58, "Rejoins FOOTPRO pour tous ces", "avantages", 26.02],
+  [26.60, 29.05, "Et peut-être trouver une autre", "opportunité", 28.44],
+  [29.06, 30.93, "Pour", "exceller", 29.68]
+ ],
+ "heros_devant": [],
+ "cartes": [
+  [8.30, 10.00, "fiche2", "TA FICHE", "g", false],
+  [10.60, 12.60, "clubs", "CLUBS", "d", false],
+  [12.70, 16.50, "fiche", "TON PROFIL", "g", true],
+  [18.95, 23.95, "fiche", "PARCOURS & STATS", "d", true],
+  [26.62, 29.05, "opps", "OPPORTUNITÉS", "d", false]
+ ],
+ "icone": [1.42, 3.00],
+ "pastilles": [
+  [11.85, 12.60, "Un club a consulté ta fiche", "👀", null, 1560],
+  [17.90, 18.90, "Vidéo de match ajoutée", "🎥", null, 1560],
+  [22.50, 23.95, "Match du week-end ajouté", "⚽", null, 1560],
+  [24.56, 26.58, "Rejoins FOOTPRO", "icone", null, 1560],
+  [29.30, 99, "footpro.site", "icone", "Rejoindre", 1560]
+ ],
+ "echo": [30.34, 30.93],
+ "sons": [
+  ["whoosh", 0.24, 0.25], ["whoosh", 2.26, 0.22], ["ding", 1.44, 0.3], ["whoosh", 3.36, 0.25], ["boom", 4.74, 0.3],
+  ["whoosh", 7.14, 0.22], ["swoosh", 8.32, 0.3], ["whoosh", 9.14, 0.22], ["swoosh", 10.62, 0.3], ["whoosh", 11.14, 0.25],
+  ["ding", 11.85, 0.35], ["swoosh", 12.72, 0.3], ["whoosh", 15.24, 0.22], ["whoosh", 18.18, 0.25], ["ding", 17.90, 0.3],
+  ["swoosh", 18.97, 0.3], ["whoosh", 19.74, 0.22], ["whoosh", 21.38, 0.22], ["ding", 22.50, 0.3], ["whoosh", 22.92, 0.22],
+  ["pop", 24.56, 0.35], ["whoosh", 25.96, 0.25], ["swoosh", 26.64, 0.3], ["whoosh", 28.38, 0.22], ["whoosh", 29.62, 0.25], ["ding", 29.30, 0.35]
+ ]
+}
