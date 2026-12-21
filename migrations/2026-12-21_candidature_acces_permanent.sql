@@ -1,0 +1,8 @@
+-- Appliquée le 21/12/2026 sur le projet Supabase footpro (migration « candidature_acces_club_permanent »).
+-- Une candidature donne au club un accès PERMANENT à la fiche et aux coordonnées du joueur (fin de la fenêtre de 7 jours).
+-- Date lointaine (31/12/2099) plutôt que 'infinity' : le site l'affiche comme une date.
+-- 1. candidatures.fin_acces_le : défaut 2099-12-31.
+-- 2. postuler() : acces_club.fin_le = 2099-12-31 (chaque nouvelle candidature, même au même club, reste reçue normalement).
+-- 3. retirer_acces() : retirer l'accès d'une demande de contact ne coupe plus l'accès venu d'une candidature.
+-- 4. Les 9 candidatures existantes passent aussi en accès permanent.
+-- Les demandes de contact (club → joueur) gardent leur fenêtre de 7 jours.
