@@ -19,11 +19,13 @@ open(sys.argv[1], "w", encoding="utf-8").write(
 """export default {
   fetch(req) {
     const url = new URL(req.url);
+    if (url.pathname === "/robots.txt") return new Response("User-agent: *\\nDisallow: /\\n", { headers: { "Content-Type": "text/plain" } });
     if (url.pathname !== "/" && url.pathname !== "/index.html") return Response.redirect(url.origin + "/", 302);
     return new Response(HTML, { headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Cache-Control": "public, max-age=300",
       "X-Content-Type-Options": "nosniff",
+      "X-Robots-Tag": "noindex, nofollow",
       "Referrer-Policy": "strict-origin-when-cross-origin",
     }});
   },
