@@ -1,0 +1,9 @@
+{
+  "name": "footpro-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application Android FOOTPRO (Capacitor) : affiche le site footpro.site.",
+  "scripts": { "sync": "cap sync android" },
+  "dependencies": { "@capacitor/android": "^9.0.0", "@capacitor/app": "^9.0.0", "@capacitor/core": "^9.0.0" },
+  "devDependencies": { "@capacitor/cli": "^9.0.0", "typescript": "^5.9.3" }
+}

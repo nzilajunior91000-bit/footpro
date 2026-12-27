@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FOOTPRO</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #050d22; color: #eaf1ff; font-family: -apple-system, system-ui, sans-serif; }
+      main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; box-sizing: border-box; }
+      h1 { margin: 0; font-size: 28px; letter-spacing: .04em; }
+      p { margin: 0; color: #9db1d8; max-width: 32ch; line-height: 1.5; }
+      button { margin-top: 8px; min-height: 48px; padding: 0 22px; border: 0; border-radius: 12px; background: #1ea7ff; color: #fff; font-size: 16px; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>FOOTPRO</h1>
+      <p id="t">Pas de connexion Internet. Vérifiez le réseau puis réessayez.</p>
+      <button id="b" type="button">Réessayer</button>
+    </main>
+    <script>
+      // L'application ouvre cette page dès qu'un chargement échoue, même s'il a seulement été annulé (deux appuis
+      // rapides) : si le réseau répond, on revient tout seul sur le site. 3 essais par minute au plus.
+      var SITE = 'https://footpro.site/';
+      function retour() { location.replace(SITE); }
+      function essayer() {
+        fetch(SITE + 'favicon.ico?' + Date.now(), { mode: 'no-cors', cache: 'no-store' }).then(function () {
+          var l = [];
+          try { l = JSON.parse(sessionStorage.getItem('essais') || '[]').filter(function (t) { return Date.now() - t < 60000; }); } catch (e) {}
+          if (l.length >= 3) return;
+          l.push(Date.now());
+          try { sessionStorage.setItem('essais', JSON.stringify(l)); } catch (e) { return; }
+          retour();
+        }).catch(function () {});
+      }
+      document.getElementById('b').addEventListener('click', retour);
+      window.addEventListener('online', essayer);
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') essayer(); });
+      setInterval(essayer, 5000);
+      essayer();
+      if (!/^fr\b/i.test(navigator.language || '')) {
+        document.documentElement.lang = 'en';
+        document.getElementById('t').textContent = 'No internet connection. Check your network and try again.';
+        document.getElementById('b').textContent = 'Try again';
+      }
+    </script>
+  </body>
+</html>
