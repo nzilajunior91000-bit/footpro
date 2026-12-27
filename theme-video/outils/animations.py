@@ -81,25 +81,13 @@ def potes(t):
         if v<=0:continue
         k=ease(v/.3);s=ca('pc'+d,lambda:objet(papier(feuille(480+48,640+48,(252,250,246)),1.4),0,0)).copy();s.paste(img(d,int(v*30)),(90+24,90+24));sprite(o,s,540+(x-540)*k,2300+(y-2300)*k,a+(1-k)*70,.98)
     return eclairer(cam(o,u,1.73,.05,.36),t)
-# 3. deux pellicules qui défilent
-def _film():
-    n=5;h=n*700;p=Image.new('RGB',(600,h),(22,24,30));d=ImageDraw.Draw(p)
-    for y in range(20,h,58):
-        for x in (14,554):d.rounded_rectangle((x,y,x+32,y+34),7,fill=(214,208,200))
-    for j in range(n):d.rectangle((58,j*700+28,542,j*700+672),fill=(0,0,0))
-    return p
+# 3. les stades punaisés au mur (préféré aux pellicules)
+STA=[('t1',285,330,-4,.86,-.1),('t3',800,345,3.5,.86,.24),('t2',270,955,3,.86,.56),('t4',815,975,-3.5,.86,.88),('t5',540,665,-1.5,1.12,1.22)]
 def pellicule(t):
-    u=t-4.1;f=ca('fi',_film);L=Image.new('RGBA',(1500,2300),(0,0,0,0));i=int(u*30);dep=ease(u/2.6)*1500+u*160
-    for x,vs,sg in ((130,('t1','t3','t5','t2','t4'),1),(770,('t4','t2','t6','t3','t1'),-1)):
-        q=f.copy()
-        for j,v in enumerate(vs):q.paste(img(v,i),(60,j*700+30))
-        y0=(-150-dep) if sg>0 else (-2450+dep);y0=y0%3500-3500
-        for y in (y0,y0+3500):
-            if y<2300 and y>-3500:
-                s=Image.new('RGBA',(640,2300),(0,0,0,0));L.paste(q,(x,int(y)))
-    z=Image.new('RGBA',L.size,(30,24,20,0));z.putalpha(L.getchannel('A').filter(ImageFilter.GaussianBlur(22)).point(lambda v:int(v*.5)));z=ImageChops.offset(z,16,22);z.alpha_composite(L);z=z.rotate(-6,Image.BILINEAR)
-    g=np.ones((2300,1),np.float32);yy=np.arange(2300)-190;g[:,0]=np.clip((1395-yy)/60,0,1);z.putalpha(ImageChops.multiply(z.getchannel('A'),Image.fromarray((g*255).astype('uint8')).resize(z.size)))
-    o=MUR.copy();poser(o,z,-210,-190);return eclairer(o,t)
+    u=t-4.1;o=MUR.copy()
+    for d,x,y,a,e,q in STA:
+        if u>q:photo(o,d,int((u-q)*30),x,y,a,u-q,'',e,24)
+    return eclairer(cam(o,u,2.0,.06,.38),t)
 # 4. le fil bleu qui relie le réseau
 NOE=[('j1',190,270,-5),('t1',540,195,2),('j3',890,285,5),('j4',165,745,4),('t3',915,760,-4),('j2',215,1200,-4),('t4',560,1235,2),('t5',885,1215,4)]
 def fil(o,a,b,k):
