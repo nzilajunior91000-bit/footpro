@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+# Clé de signature : ne jamais mettre dans Git
+keystore.properties
+*.jks
+*.keystore
+*.aab
+*.apk

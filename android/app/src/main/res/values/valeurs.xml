@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">FOOTPRO</string>
+    <string name="asset_statements" translatable="false">[{\"relation\":[\"delegate_permission/common.handle_all_urls\"],\"target\":{\"namespace\":\"web\",\"site\":\"https://footpro.site\"}}]</string>
+    <color name="marine">#0b1426</color>
+    <color name="marine_logo">#091532</color>
+    <style name="Theme.Footpro" parent="android:Theme.Translucent.NoTitleBar" />
+</resources>

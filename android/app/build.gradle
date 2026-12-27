@@ -1,0 +1,42 @@
+plugins { id 'com.android.application' }
+
+// La clé d'envoi reste hors de Git (voir LISEZMOI.md).
+def cle = new Properties()
+def fichierCle = rootProject.file('keystore.properties')
+if (fichierCle.exists()) fichierCle.withInputStream { cle.load(it) }
+
+android {
+    namespace 'site.footpro.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'site.footpro.app' // définitif après le premier envoi sur Google Play
+        minSdk 24
+        targetSdk 36
+        versionCode 1 // à augmenter à chaque envoi
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        if (fichierCle.exists()) {
+            envoi {
+                storeFile rootProject.file(cle['storeFile'])
+                storePassword cle['storePassword']
+                keyAlias cle['keyAlias']
+                keyPassword cle['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            if (fichierCle.exists()) signingConfig signingConfigs.envoi
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0' }
