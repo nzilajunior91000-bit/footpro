@@ -147,7 +147,7 @@ def _lum():
     return .80+.235*a
 LUM=_lum()
 def eclairer(o,t):
-    dx=150+18*t%120;x=int(dx);y=int(120+6*t);l=LUM[y:y+H,x:x+W]
+    dx=150+18*t%120;x=int(dx);y=min(LUM.shape[0]-H,int(120+6*t));l=LUM[y:y+H,x:x+W]
     a=np.asarray(o.convert('RGB'),np.float32);t3=np.array((1.0,.995,.985),np.float32)
     k=l[...,None]*(t3 if 0 else 1);k=np.concatenate([k,k*1.0-.004,k*1.0+(1-k)*.05],-1);return Image.fromarray((a*k).clip(0,255).astype('uint8')).convert('RGBA')
 def cam(o,u,d,z=.045,cy=.4):

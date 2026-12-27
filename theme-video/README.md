@@ -25,7 +25,10 @@
 - carte pliée, épingle sur le pays, étiquette avec drapeau, vraie annonce ;
 - fiches des agents ;
 - annonce imprimée avec bouton entouré au feutre ;
-- mois coché au feutre et étiquette « 0 € ».
+- mois coché au feutre et étiquette « 0 € » ;
+- dans `outils/animations.py` : mur qui se déchire sur une vidéo, photos distribuées comme des cartes, pellicules qui défilent, réseau relié par un fil bleu, compteurs, puzzle, page qui se déroule, tableau tactique, annonce tamponnée avec candidatures, dossier du joueur qui s'ouvre.
+
+Varier les animations d'une vidéo à l'autre, et glisser ses propres passages vidéo dans les scènes.
 
 ## Règles à toujours respecter
 
